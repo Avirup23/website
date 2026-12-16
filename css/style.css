@@ -116,7 +116,7 @@ nav{
     height: 11vh;
     display:grid;
     grid-auto-flow: column;
-    justify-content:space-around;
+    justify-content:space-between;
     align-items: center;
     padding: 1vw 0px;
     background-color: hsl(var(--hue), 100%, 20%, .20);
@@ -124,51 +124,71 @@ nav{
 }
 
 .menu{
-    display: grid;
-    gap: 5vw;
-    grid-auto-flow: column;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 3px;
+    margin-right: 5vw;
+    background-color: hsla(228, 15%, 15%, .6);
+    border: 1px solid var(--first-color-alt);
+    border-radius: 999px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
 }
 
 .menu a{
+    position: relative;
     font-size: var(--h2-font-size);
-    background-color:var(--body-color);
-    color:var(--title-color);
-    padding:4px;
-    margin: auto;
-    border-radius: 5px;
-    border: 2px solid var(--first-color-alt);
-    text-decoration: none;
-    transition: background-color 0.3s ease;
+    font-weight: var(--font-medium);
+    letter-spacing: .04em;
+    color: var(--text-color);
+    padding: .3rem .85rem;
+    margin: 0;
+    border: none;
+    border-radius: 999px;
+    background-color: transparent;
+    transition: color .3s ease, background-color .3s ease;
+}
+
+.menu a:hover,
+.menu a:focus-visible{
+    color: var(--first-color);
+    background-color: hsl(var(--hue) 100% 75% / .12);
+    outline: none;
+}
+
+.menu a:active{
+    background-color: var(--first-color-alt);
+    color: var(--title-color);
 }
 
 .menu-logo{
-    display: flex;
-    font-size: 3rem;
+    display: none;
+    font-size: 1.8rem;
     padding-right: 5vw;
     color: var(--first-color);
-    display: none;
     cursor: pointer;
 }
 
 .close-logo{
-    display: flex;
-    font-size: 3rem;
-    padding-top: 1vh;
-    padding-right: 5vw;
-    color: var(--text-color);
     display: none;
+    font-size: 1.6rem;
+    padding: 2vh 5vw 1vh 0;
+    color: var(--text-color);
     cursor: pointer;
+    transition: color .3s ease;
+}
+
+.close-logo:hover{
+    color: var(--first-color);
 }
 
 .logo{
     padding-left: 5vw;
-    font-size: 2.5rem;
-    padding-top: 1vh;
+    font-size: var(--h2-font-size);
+    font-weight: var(--font-semi-bold);
+    letter-spacing: .05em;
     color: var(--first-color);
-}
-
-.menu a:hover{
-    background-color:var(--first-color-alt);
 }
 
 /* wrapper */
@@ -294,31 +314,47 @@ nav{
         display: flex;
     }
     .menu{
-        background-color: var(--first-color-alt);
         position: fixed;
-        right:-100%;
+        right: -100%;
         top: 0;
         display: flex;
-        justify-content:start;
-        text-align: left;
         flex-direction: column;
-        width: 55vw;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        width: 50vw;
+        max-width: 240px;
         height: 100vh;
-        transition: right .5s;
+        margin-right: 0;
+        padding: 0;
+        background-color: hsla(228, 15%, 15%, .92);
+        border: none;
+        border-left: 1px solid var(--first-color-alt);
+        border-radius: 0;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        transition: right .45s cubic-bezier(.2, .8, .2, 1);
     }
     .close-logo{
         display: flex;
         margin-left: auto;
     }
     .menu a{
-        font-size: var(--biggest-font-size);
-        background-color:transparent;
+        font-size: var(--h2-font-size);
+        color: var(--title-color);
+        background-color: transparent;
         margin: 0;
-        border-radius: 0px;
-        border: 0px;
-        text-decoration: none;
-        padding-left: 5vw;
-        padding-block: 3vh;
+        padding: 1.6vh 6vw;
+        border-radius: 0;
+        border-left: 2px solid transparent;
+        transition: color .3s ease, border-color .3s ease, background-color .3s ease, padding-left .3s ease;
+    }
+    .menu a:hover,
+    .menu a:focus-visible{
+        color: var(--first-color);
+        border-left-color: var(--first-color);
+        background-color: hsl(var(--hue) 100% 75% / .08);
+        padding-left: 8vw;
     }
     .slide-right{
         right: 0;
@@ -945,7 +981,7 @@ nav{
         transition: transform 8s ease;
     }
     
-    /* Replace these urls with your actual image paths e.g. url('../static/photo1.jpg') */
+     Replace these urls with your actual image paths e.g. url('../static/photo1.jpg') 
     .jar-img-3 { background-image: url('https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/219/1640219-i-0ddf00e2e915'); }
     .jar-img-2 { background-image: url('https://assets.vogue.in/photos/5d511b816bda97000860e661/master/w_1600,c_limit/shawshank-redemption-tim-robbins-andy-dufresne-rain-scene.jpg'); }
     .jar-img-1 { background-image: url('https://media.licdn.com/dms/image/v2/D4D12AQE78xtXCJbrcg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1722659619292?e=2147483647&v=beta&t=Kp_9_Y81AxG4QUp750DDNcfuNhoJiy3H1u961LLtnFg'); }
@@ -963,7 +999,7 @@ nav{
         z-index: 1;
     }
     
-    /* Content */
+     Content 
     .jar-content {
         position: relative;
         z-index: 2;
@@ -1003,7 +1039,7 @@ nav{
         line-height: 1.75;
     }
     
-    /* Enter Button */
+    
     .jar-enter-btn {
         position: relative;
         margin-top: 1.5rem;
@@ -1054,4 +1090,5 @@ nav{
     @keyframes rippleRing {
         0%   { opacity: 0.6; transform: scale(0.9); }
         100% { opacity: 0;   transform: scale(1.15); }
-    } */
+    } 
+*/
