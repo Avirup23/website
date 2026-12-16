@@ -1,7 +1,5 @@
-import urllib.parse
 import feedparser
-from datetime import datetime, timedelta,timezone
-import asyncio
+from datetime import datetime, timedelta, timezone
 import json
 import os
 import re
@@ -14,13 +12,6 @@ now_ist = datetime.now(IST)
 hour = now_ist.hour
 greeting = "Good evening" if hour >= 17 else "Good afternoon" if hour >= 12 else "Good morning"
 time_str = now_ist.strftime("%I:%M %p IST, %A %d %B %Y")
-
-# ══════════════════════════════════════════════════════════════════════════════
-# CREDENTIALS — set these as GitHub Secrets (or in your local environment)
-# ══════════════════════════════════════════════════════════════════════════════
-TELEGRAM_API_ID    = os.environ.get("TELEGRAM_API_ID", "")
-TELEGRAM_API_HASH  = os.environ.get("TELEGRAM_API_HASH", "")
-TELEGRAM_SESSION   = os.environ.get("TELEGRAM_SESSION", "")
 
 # ══════════════════════════════════════════════════════════════════════════════
 # SOURCES
@@ -63,19 +54,6 @@ RSS_FEEDS = {
         "https://thediplomat.com/feed/",
     ],
 }
-
-REDDIT_FEEDS = [
-    "https://www.reddit.com/r/geopolitics.rss",
-    "https://www.reddit.com/r/worldnews.rss",
-    "https://www.reddit.com/r/economics.rss",
-    "https://www.reddit.com/r/Sino.rss",
-    "https://www.reddit.com/r/CredibleDefense.rss",
-    "https://www.reddit.com/r/investing.rss",
-]
-
-TELEGRAM_CHANNELS = [
-    "geopolitics_prime",
-]
 
 # ══════════════════════════════════════════════════════════════════════════════
 # SCORING
@@ -123,7 +101,6 @@ def parse_published(published_str: str):
         try:
             dt = datetime.strptime(published_str, fmt)
             if dt.tzinfo is None:
-                from datetime import timezone
                 dt = dt.replace(tzinfo=timezone.utc)
             return dt
         except Exception:
@@ -140,7 +117,6 @@ def age_decay(published_str: str) -> float:
     - 3–4 days   → 0.40
     - 4–5 days   → 0.25
     """
-    from datetime import timezone
     dt = parse_published(published_str)
     if dt is None:
         return 0.75  # unknown age gets a moderate penalty
@@ -170,7 +146,6 @@ def label(s: int) -> str:
 
 def is_too_old(published_str: str) -> bool:
     """Returns True if article is older than RSS_MAX_AGE_DAYS."""
-    from datetime import timezone
     dt = parse_published(published_str)
     if dt is None:
         return False  # can't determine age, keep it
@@ -178,7 +153,7 @@ def is_too_old(published_str: str) -> bool:
     return dt < cutoff
 
 # ══════════════════════════════════════════════════════════════════════════════
-# FETCHERS
+# FETCHER
 # ══════════════════════════════════════════════════════════════════════════════
 def fetch_rss() -> list[dict]:
     items = []
@@ -228,80 +203,6 @@ def fetch_rss() -> list[dict]:
     print(f"  ✅ RSS: {len(items)} articles kept, {skipped_old} skipped (>{RSS_MAX_AGE_DAYS}d old)")
     return items
 
-
-def fetch_reddit() -> list[dict]:
-    items = []
-    skipped_old = 0
-    for rss_url in REDDIT_FEEDS:
-        try:
-            feed = feedparser.parse(rss_url)  # parse .rss directly
-            for e in feed.entries[:25]:
-                published = e.get("published", "")
-                if is_too_old(published):
-                    skipped_old += 1
-                    continue
-                title = e.get("title", "")
-                s = score(title, published)
-                subreddit = rss_url.split("/r/")[1].replace(".rss", "")
-                items.append({
-                    "source": "reddit",
-                    "category": "Reddit",
-                    "subreddit": subreddit,
-                    "outlet": f"r/{subreddit}",
-                    "title": title,
-                    "url": e.get("link", ""),
-                    "published": published,
-                    "importance": s,
-                    "importanceLabel": label(s),
-                    "fetched_at": datetime.utcnow().isoformat(),
-                })
-        except Exception as ex:
-            print(f"  ❌ Reddit {rss_url}: {ex}")
-    print(f"  ✅ Reddit: {len(items)} posts kept, {skipped_old} skipped (>{RSS_MAX_AGE_DAYS}d old)")
-    return items
-
-
-async def _telegram_fetch() -> list[dict]:
-    from telethon import TelegramClient
-    from telethon.sessions import StringSession
-    from datetime import timezone
-    items = []
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=12)
-    async with TelegramClient(StringSession(TELEGRAM_SESSION), int(TELEGRAM_API_ID), TELEGRAM_API_HASH) as client:
-        for ch in TELEGRAM_CHANNELS:
-            try:
-                entity = await client.get_entity(ch)
-                async for msg in client.iter_messages(entity, limit=200, offset_date=None):
-                    if not msg.text:
-                        continue
-                    if msg.date and msg.date < cutoff:
-                        break
-                    items.append({
-                        "source":        "telegram",
-                        "channel":       ch,
-                        "channel_title": getattr(entity, "title", ch),
-                        "full_text":     msg.text.strip(),
-                        "headline":      msg.text.strip().splitlines()[0][:280],
-                        "has_media":     msg.media is not None,
-                        "url":           f"https://t.me/{ch}/{msg.id}",
-                        "posted_at":     msg.date.isoformat() if msg.date else None,
-                        "fetched_at":    datetime.utcnow().isoformat(),
-                    })
-            except Exception as ex:
-                print(f"  ❌ Telegram @{ch}: {ex}")
-    print(f"  ✅ Telegram: {len(items)} messages")
-    return items
-
-def fetch_telegram() -> list[dict]:
-    if not all([TELEGRAM_API_ID, TELEGRAM_API_HASH, TELEGRAM_SESSION]):
-        print("  ⚠️  Telegram credentials missing — skipping")
-        return []
-    try:
-        return asyncio.run(_telegram_fetch())
-    except Exception as ex:
-        print(f"  ❌ Telegram: {ex}")
-        return []
-
 # ══════════════════════════════════════════════════════════════════════════════
 # PODCAST SCRIPT GENERATION
 # ══════════════════════════════════════════════════════════════════════════════
@@ -312,10 +213,7 @@ def generate_podcast(all_items: list[dict]) -> None:
         return
 
     # Pick Critical + High items, top 20 by importance
-    headlines = [
-        a for a in all_items
-        if a.get("source") in ("rss", "reddit") and (a.get("importance") or 0) >= 50
-    ]
+    headlines = [a for a in all_items if (a.get("importance") or 0) >= 50]
     headlines.sort(key=lambda x: -(x.get("importance") or 0))
     headlines = headlines[:20]
 
@@ -324,7 +222,7 @@ def generate_podcast(all_items: list[dict]) -> None:
         return
 
     headline_list = "\n".join(
-        f"{i+1}. [{a['importanceLabel']}] {a['title']} — {a.get('outlet') or a.get('subreddit', '')}"
+        f"{i+1}. [{a['importanceLabel']}] {a['title']} — {a.get('outlet', '')}"
         for i, a in enumerate(headlines)
     )
 
@@ -361,25 +259,15 @@ Headlines:
 # MAIN
 # ══════════════════════════════════════════════════════════════════════════════
 if __name__ == "__main__":
-    print("🔄 Fetching all sources...")
+    print("🔄 Fetching RSS feeds...")
 
-    rss_items      = fetch_rss()
-    # reddit_items   = fetch_reddit()
-    # telegram_items = fetch_telegram()
-
-    all_items = rss_items # + reddit_items + telegram_items
-
-    # Sort: RSS first, then Reddit, then Telegram; within each source by importance desc
-    source_order = {"rss": 0} #, "reddit": 1, "telegram": 2}
-    all_items.sort(key=lambda x: (source_order.get(x["source"], 9), -x.get("importance", 0)))
+    all_items = fetch_rss()
+    all_items.sort(key=lambda x: -x.get("importance", 0))
 
     out = os.path.join(os.path.dirname(__file__), "news.json")
     with open(out, "w", encoding="utf-8") as f:
         json.dump(all_items, f, indent=2, ensure_ascii=False)
 
     print(f"\n✅ {len(all_items)} items → news.json")
-    for src in ["rss", "reddit", "telegram"]:
-        n = sum(1 for x in all_items if x["source"] == src)
-        print(f"   {src:<10} {n}")
 
     generate_podcast(all_items)

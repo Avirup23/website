@@ -14,7 +14,6 @@
   --high:      #e07a34;
   --medium:    #4a90d9;
   --low:       #555555;
-  --tg:        #2a8fd4;       /* telegram blue */
   --font-head: 'Playfair Display', Georgia, serif;
   --font-body: 'IBM Plex Sans', sans-serif;
   --font-mono: 'IBM Plex Mono', monospace;
@@ -90,7 +89,6 @@ body {
 
 .nav-tab:hover { color: var(--text); }
 .nav-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
-.nav-tab.tg-tab.active { color: var(--tg); border-bottom-color: var(--tg); }
 
 /* ── Layout ───────────────────────────────────────────────── */
 .main { padding: 40px 40px 80px; }
@@ -230,89 +228,6 @@ body {
 }
 .card-link:hover { gap: 10px; }
 
-/* ── Telegram view ────────────────────────────────────────── */
-.tg-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 16px;
-  margin-bottom: 48px;
-}
-
-.tg-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--tg);
-  border-radius: 2px;
-  padding: 20px;
-  cursor: pointer;
-  transition: border-color 0.25s, transform 0.25s;
-}
-.tg-card:hover {
-  border-color: var(--tg);
-  transform: translateY(-3px);
-}
-
-.tg-channel {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  color: var(--tg);
-  letter-spacing: 0.08em;
-  margin-bottom: 10px;
-}
-
-.tg-headline {
-  font-family: var(--font-head);
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.45;
-  color: var(--text);
-  margin-bottom: 10px;
-}
-
-.tg-body {
-  font-size: 0.82rem;
-  line-height: 1.65;
-  color: var(--text-dim);
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.tg-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid var(--border);
-}
-
-.tg-stats {
-  display: flex;
-  gap: 12px;
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  color: var(--muted);
-}
-
-.tg-time {
-  font-family: var(--font-mono);
-  font-size: 0.62rem;
-  color: var(--muted);
-}
-
-.tg-toggle {
-  background: none;
-  border: none;
-  color: var(--accent, #4a9eff);
-  cursor: pointer;
-  font-size: 0.78rem;
-  padding: 2px 0 4px;
-  text-align: left;
-}
-.tg-toggle:hover { text-decoration: underline; }
-.tg-body { margin-top: 4px; }   /* keep your existing tg-body styles */
-
 /* ── Empty / Loading ──────────────────────────────────────── */
 .state-msg {
   font-family: var(--font-mono);
@@ -350,5 +265,4 @@ body {
   .main { padding: 24px 20px 60px; }
   .masthead-title { font-size: 1.8rem; }
   .card { min-width: 260px; max-width: 260px; }
-  .tg-grid { grid-template-columns: 1fr; }
 }
