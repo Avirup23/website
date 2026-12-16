@@ -345,7 +345,7 @@ Headlines:
 
     try:
         print("\n🎙  Generating podcast script via Groq...")
-        llm     = ChatGroq(api_key=api_key, model="llama-3.3-70b-versatile", temperature=0.7)
+        llm     = ChatGroq(api_key=api_key, model="openai/gpt-oss-120b", temperature=0.7)
         message = llm.invoke([HumanMessage(content=prompt)])
         script  = message.content.strip()
 
@@ -364,13 +364,13 @@ if __name__ == "__main__":
     print("🔄 Fetching all sources...")
 
     rss_items      = fetch_rss()
-    reddit_items   = fetch_reddit()
-    telegram_items = fetch_telegram()
+    # reddit_items   = fetch_reddit()
+    # telegram_items = fetch_telegram()
 
-    all_items = rss_items + reddit_items + telegram_items
+    all_items = rss_items # + reddit_items + telegram_items
 
     # Sort: RSS first, then Reddit, then Telegram; within each source by importance desc
-    source_order = {"rss": 0, "reddit": 1, "telegram": 2}
+    source_order = {"rss": 0} #, "reddit": 1, "telegram": 2}
     all_items.sort(key=lambda x: (source_order.get(x["source"], 9), -x.get("importance", 0)))
 
     out = os.path.join(os.path.dirname(__file__), "news.json")
