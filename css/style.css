@@ -1,6 +1,6 @@
 /* variables */
 :root{
-    --hue: 365;
+    --hue: 120;
     --first-color: hsl(var(--hue), 100%, 75%);
     --first-color-alt: hsl(var(--hue), 56%, 35%);
     --title-color: hsl(228, 8%, 95%);
@@ -577,8 +577,8 @@ nav{
     left: 0;
     width: 100%;
     height: 100%;
-    background: radial-gradient(circle at 20% 50%, rgba(255, 107, 157, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(255, 107, 157, 0.08) 0%, transparent 50%);
+    background: radial-gradient(circle at 20% 50%, var(--first-color) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, var(--first-color-alt) 0%, transparent 50%);
     pointer-events: none;
 }
 
@@ -825,13 +825,13 @@ nav{
 #layer5 .swiper-button-prev,
 #layer5 .swiper-button-next{
     color: var(--first-color);
-    background: rgba(255, 107, 157, 0.15);
+    background: var(--first-color-alt);
     width: 55px;
     height: 55px;
     border-radius: 50%;
     backdrop-filter: blur(10px);
     transition: all 0.3s ease;
-    border: 2px solid rgba(255, 107, 157, 0.3);
+    border: 2px solid var(--first-color);
 }
 
 #layer5 .swiper-button-prev:hover,

@@ -5,6 +5,23 @@
     const canvas = document.getElementById('three-canvas');
     if (!canvas) return;
 
+    // Resolve a CSS custom property (even nested ones like hsl(var(--hue), ...)) to a THREE.Color
+    function cssColor(varName) {
+        const el = document.createElement('div');
+        el.style.color = `var(${varName})`;
+        document.body.appendChild(el);
+        const resolved = getComputedStyle(el).color; // always "rgb(r, g, b)"
+        document.body.removeChild(el);
+        return new THREE.Color(resolved);
+    }
+
+    const COLORS = {
+        first: cssColor('--first-color'),
+        alt:   cssColor('--first-color-alt'),
+        title: cssColor('--title-color'),
+        bg:    cssColor('--container-color')
+    };
+
     // Scene setup
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(
@@ -22,7 +39,7 @@
     
     renderer.setSize(canvas.offsetWidth, canvas.offsetHeight);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-    renderer.setClearColor(0x252833);
+    renderer.setClearColor(COLORS.bg);
     
     camera.position.z = 50;
 
@@ -66,7 +83,12 @@
         particles.setAttribute('position', new THREE.BufferAttribute(positions, 3));
         
         // Vary color and opacity by depth
-        const layerColors = [0xff6b9d, 0xff8ab3, 0xffa9c9, 0xc084a3];
+        const layerColors = [
+            COLORS.first.clone(),
+            COLORS.first.clone().lerp(COLORS.title, 0.25),
+            COLORS.first.clone().lerp(COLORS.title, 0.45),
+            COLORS.first.clone().lerp(COLORS.alt, 0.5)
+        ];
         const particleMaterial = new THREE.PointsMaterial({
             color: layerColors[layer],
             size: 0.8 + (layer * 0.2),
@@ -93,7 +115,7 @@
     for (let i = 0; i < 3; i++) {
         const ambientGeo = new THREE.IcosahedronGeometry(15 + i * 5, 1);
         const ambientMat = new THREE.MeshBasicMaterial({
-            color: 0xff6b9d,
+            color: COLORS.first,
             wireframe: true,
             transparent: true,
             opacity: 0.08 - (i * 0.02)
