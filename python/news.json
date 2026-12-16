@@ -9,7 +9,7 @@
     "published": "Wed, 16 Dec 2026 06:16:57 +0530",
     "importance": 60,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:47.279214"
+    "fetched_at": "2026-12-16T06:25:02.733532"
   },
   {
     "source": "rss",
@@ -21,7 +21,7 @@
     "published": "Wed, 16 Dec 2026 10:53:01 +0530",
     "importance": 60,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:47.516128"
+    "fetched_at": "2026-12-16T06:25:02.985819"
   },
   {
     "source": "rss",
@@ -33,7 +33,7 @@
     "published": "Wed, 16 Dec 2026 09:13:59 +0530",
     "importance": 60,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:47.516376"
+    "fetched_at": "2026-12-16T06:25:02.986066"
   },
   {
     "source": "rss",
@@ -45,7 +45,7 @@
     "published": "Wed, 16 Dec 2026 04:21:37 +0000",
     "importance": 60,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:53.951895"
+    "fetched_at": "2026-12-16T06:25:10.433671"
   },
   {
     "source": "rss",
@@ -57,7 +57,19 @@
     "published": "Wed, 16 Dec 2026 04:19:45 GMT",
     "importance": 52,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:43.538919"
+    "fetched_at": "2026-12-16T06:25:00.366819"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+    "published": "Wed, 16 Dec 2026 05:34:55 GMT",
+    "importance": 52,
+    "importanceLabel": "High",
+    "fetched_at": "2026-12-16T06:25:00.366940"
   },
   {
     "source": "rss",
@@ -69,7 +81,7 @@
     "published": "Wed, 16 Dec 2026 03:31:32 GMT",
     "importance": 52,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:45.311111"
+    "fetched_at": "2026-12-16T06:25:02.127890"
   },
   {
     "source": "rss",
@@ -81,7 +93,7 @@
     "published": "Wed, 16 Dec 2026 10:46:34 +0530",
     "importance": 52,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:47.516159"
+    "fetched_at": "2026-12-16T06:25:02.985847"
   },
   {
     "source": "rss",
@@ -93,7 +105,7 @@
     "published": "Wed, 16 Dec 2026 05:20:20 +0000",
     "importance": 52,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:48.092416"
+    "fetched_at": "2026-12-16T06:25:03.621644"
   },
   {
     "source": "rss",
@@ -105,7 +117,7 @@
     "published": "Wed, 16 Dec 2026 05:36:01 +0300",
     "importance": 52,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:49.922766"
+    "fetched_at": "2026-12-16T06:25:06.197921"
   },
   {
     "source": "rss",
@@ -117,7 +129,19 @@
     "published": "Tue, 15 Dec 2026 17:31:47 GMT",
     "importance": 51,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-16T05:59:50.032637"
+    "fetched_at": "2026-12-16T06:25:06.314012"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "Tech Leads Rebound in Stocks as Treasuries Slip: Markets Wrap",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+    "published": "Tue, 15 Dec 2026 22:06:31 GMT",
+    "importance": 44,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-16T06:25:00.366789"
   },
   {
     "source": "rss",
@@ -129,31 +153,19 @@
     "published": "Wed, 16 Dec 2026 05:54:39 GMT",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538503"
+    "fetched_at": "2026-12-16T06:25:00.366851"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Bloomberg Markets",
-    "title": "Asian Stocks Bounce Off 8-Month Low, US Futures Up: Markets Wrap",
+    "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
     "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-    "published": "Tue, 15 Dec 2026 22:06:31 GMT",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+    "published": "Wed, 16 Dec 2026 05:35:09 GMT",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538699"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
-    "published": "Wed, 16 Dec 2026 02:19:30 GMT",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538866"
+    "fetched_at": "2026-12-16T06:25:00.366914"
   },
   {
     "source": "rss",
@@ -165,7 +177,7 @@
     "published": "Wed, 16 Dec 2026 05:01:07 +0000",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716583"
+    "fetched_at": "2026-12-16T06:25:00.470273"
   },
   {
     "source": "rss",
@@ -177,7 +189,7 @@
     "published": "Wed, 16 Dec 2026 05:00:25 GMT",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311200"
+    "fetched_at": "2026-12-16T06:25:02.127976"
   },
   {
     "source": "rss",
@@ -189,7 +201,19 @@
     "published": "Wed, 16 Dec 2026 01:34:12 GMT",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311276"
+    "fetched_at": "2026-12-16T06:25:02.128063"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "Why are steel stocks gaining in a weak market? Jindal Steel, JSW Steel, Tata Steel rise up to 2% - Should you buy?",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/steel_stocks_rising_1797401580173_jIff_1797401585690_ZmVN_16b74f7a-0e27-4830-a673-1e4c7bf4ba5d_DuO6.jpg",
+    "url": "https://www.livemint.com/market/stock-market-news/why-are-steel-stocks-gaining-in-a-weak-market-jindal-steel-jsw-steel-tata-steel-rise-up-to-2-should-you-buy-11797401270985.html",
+    "published": "Wed, 16 Dec 2026 11:44:56 +0530",
+    "importance": 44,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-16T06:25:02.985657"
   },
   {
     "source": "rss",
@@ -201,7 +225,7 @@
     "published": "Wed, 16 Dec 2026 09:15:02 +0530",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516345"
+    "fetched_at": "2026-12-16T06:25:02.986037"
   },
   {
     "source": "rss",
@@ -213,7 +237,7 @@
     "published": "Wed, 16 Dec 2026 08:04:02 +0300",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922527"
+    "fetched_at": "2026-12-16T06:25:06.197692"
   },
   {
     "source": "rss",
@@ -225,7 +249,7 @@
     "published": "Wed, 16 Dec 2026 04:38:01 +0300",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922837"
+    "fetched_at": "2026-12-16T06:25:06.198002"
   },
   {
     "source": "rss",
@@ -237,19 +261,7 @@
     "published": "Wed, 16 Dec 2026 04:00:00 +0300",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922871"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
-    "thumbnail": null,
-    "url": "https://tass.com/world/2235863",
-    "published": "Wed, 16 Dec 2026 03:02:00 +0300",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922935"
+    "fetched_at": "2026-12-16T06:25:06.198035"
   },
   {
     "source": "rss",
@@ -261,19 +273,7 @@
     "published": "Tue, 15 Dec 2026 11:37:20 GMT",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032834"
-  },
-  {
-    "source": "rss",
-    "category": "Middle East",
-    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-    "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-    "published": "Wed, 16 Dec 2026 01:35:40 +0000",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.952189"
+    "fetched_at": "2026-12-16T06:25:06.314219"
   },
   {
     "source": "rss",
@@ -285,7 +285,7 @@
     "published": "Tue, 15 Dec 2026 23:57:00 +0900",
     "importance": 44,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090041"
+    "fetched_at": "2026-12-16T06:25:10.560824"
   },
   {
     "source": "rss",
@@ -297,7 +297,7 @@
     "published": "Tue, 15 Dec 2026 09:14:12 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538548"
+    "fetched_at": "2026-12-16T06:25:00.366967"
   },
   {
     "source": "rss",
@@ -309,7 +309,7 @@
     "published": "Tue, 15 Dec 2026 16:29:07 +0000",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716204"
+    "fetched_at": "2026-12-16T06:25:00.469876"
   },
   {
     "source": "rss",
@@ -321,7 +321,7 @@
     "published": "Tue, 15 Dec 2026 21:50:06 +0000",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716264"
+    "fetched_at": "2026-12-16T06:25:00.469935"
   },
   {
     "source": "rss",
@@ -333,7 +333,19 @@
     "published": "Tue, 15 Dec 2026 15:14:24 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:44.674314"
+    "fetched_at": "2026-12-16T06:25:01.248471"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "G20 leaders adopt declaration on private sector, AI, omit Ukraine",
+    "thumbnail": null,
+    "url": "https://tass.com/world/2235863",
+    "published": "Wed, 16 Dec 2026 03:02:00 +0300",
+    "importance": 37,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-16T06:25:06.198096"
   },
   {
     "source": "rss",
@@ -345,7 +357,7 @@
     "published": "Tue, 15 Dec 2026 17:55:25 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032592"
+    "fetched_at": "2026-12-16T06:25:06.313930"
   },
   {
     "source": "rss",
@@ -357,7 +369,7 @@
     "published": "Tue, 15 Dec 2026 16:28:38 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032704"
+    "fetched_at": "2026-12-16T06:25:06.314093"
   },
   {
     "source": "rss",
@@ -369,7 +381,7 @@
     "published": "Tue, 15 Dec 2026 16:10:17 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032736"
+    "fetched_at": "2026-12-16T06:25:06.314124"
   },
   {
     "source": "rss",
@@ -381,7 +393,7 @@
     "published": "Tue, 15 Dec 2026 08:37:37 GMT",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032942"
+    "fetched_at": "2026-12-16T06:25:06.314323"
   },
   {
     "source": "rss",
@@ -393,7 +405,7 @@
     "published": "Tue, 15 Dec 2026 15:53:58 +0000",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.760168"
+    "fetched_at": "2026-12-16T06:25:10.217040"
   },
   {
     "source": "rss",
@@ -405,7 +417,19 @@
     "published": "Tue, 15 Dec 2026 18:28:00 +0900",
     "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090159"
+    "fetched_at": "2026-12-16T06:25:10.560937"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade",
+    "published": "Wed, 16 Dec 2026 05:52:29 GMT",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-16T06:25:00.366884"
   },
   {
     "source": "rss",
@@ -417,7 +441,7 @@
     "published": "Wed, 16 Dec 2026 05:30:00 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538583"
+    "fetched_at": "2026-12-16T06:25:00.367026"
   },
   {
     "source": "rss",
@@ -429,43 +453,7 @@
     "published": "Wed, 16 Dec 2026 04:58:10 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538781"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "Xi, Takaichi Hold Longest Talk Since Ties Soured Over Taiwan",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/xi-takaichi-hold-longest-talk-since-souring-of-ties-video",
-    "published": "Wed, 16 Dec 2026 00:54:14 GMT",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538808"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "AI Guardrails in Focus as Trump Hosts Xi for Post-G20 Dinner",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-china-show-12-16-2026-video",
-    "published": "Wed, 16 Dec 2026 04:48:54 GMT",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538835"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "Hedge Funds Bet on Deeper Slide in Aussie From 16-Month Low",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
-    "published": "Wed, 16 Dec 2026 04:35:33 GMT",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538892"
+    "fetched_at": "2026-12-16T06:25:00.367190"
   },
   {
     "source": "rss",
@@ -477,7 +465,7 @@
     "published": "Wed, 16 Dec 2026 05:50:51 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716169"
+    "fetched_at": "2026-12-16T06:25:00.469842"
   },
   {
     "source": "rss",
@@ -489,7 +477,7 @@
     "published": "Wed, 16 Dec 2026 04:21:44 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311147"
+    "fetched_at": "2026-12-16T06:25:02.127927"
   },
   {
     "source": "rss",
@@ -501,7 +489,7 @@
     "published": "Wed, 16 Dec 2026 05:00:06 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311175"
+    "fetched_at": "2026-12-16T06:25:02.127953"
   },
   {
     "source": "rss",
@@ -513,7 +501,7 @@
     "published": "Wed, 16 Dec 2026 05:00:14 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311299"
+    "fetched_at": "2026-12-16T06:25:02.128085"
   },
   {
     "source": "rss",
@@ -525,7 +513,7 @@
     "published": "Wed, 16 Dec 2026 11:01:31 +0530",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516095"
+    "fetched_at": "2026-12-16T06:25:02.985791"
   },
   {
     "source": "rss",
@@ -537,7 +525,7 @@
     "published": "Wed, 16 Dec 2026 10:29:59 +0530",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516224"
+    "fetched_at": "2026-12-16T06:25:02.985910"
   },
   {
     "source": "rss",
@@ -549,31 +537,19 @@
     "published": "Wed, 16 Dec 2026 10:15:54 +0530",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516284"
+    "fetched_at": "2026-12-16T06:25:02.985967"
   },
   {
     "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "US markets today: Why did Dow Jones fall 800 points and turn negative for 2026? Explained in 3 factors",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/Dow_Jones_1797388858041_nkaa_1797388858130_rAhs_a7570a9c-dcb5-460b-8a86-403d8c1c3318_KTwd.png",
-    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-why-dow-jones-fell-800-points-turned-negative-for-2026-explained-with-three-factors-11797387057749.html",
-    "published": "Wed, 16 Dec 2026 08:11:46 +0530",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Can Indian missiles find buyers via French fighter jets?",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/5b3e49b8-32ab-4dcb-8e04-cc1892c28b48_b1bf006b.jpg?itok=dB34esTe&v=1797397027",
+    "url": "https://www.scmp.com/week-asia/economics/article/3378263/can-indian-missiles-find-buyers-french-fighter-jets",
+    "published": "Wed, 16 Dec 2026 06:00:07 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516447"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/stw_16_dec_1797386054836_rTyV_1797386054938_u8rm_e43b214b-e11e-4d35-a24e-010cd0e1b559_I9WY.png",
-    "url": "https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-hdfc-bank-groww-maruti-suzuki-shares-in-focus-on-wednesday-december-16-full-list-here-11797384943801.html",
-    "published": "Wed, 16 Dec 2026 07:29:55 +0530",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:47.516476"
+    "fetched_at": "2026-12-16T06:25:03.621569"
   },
   {
     "source": "rss",
@@ -585,7 +561,7 @@
     "published": "Wed, 16 Dec 2026 05:37:19 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092370"
+    "fetched_at": "2026-12-16T06:25:03.621619"
   },
   {
     "source": "rss",
@@ -597,7 +573,7 @@
     "published": "Wed, 16 Dec 2026 04:30:32 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092568"
+    "fetched_at": "2026-12-16T06:25:03.621783"
   },
   {
     "source": "rss",
@@ -609,7 +585,7 @@
     "published": "Wed, 16 Dec 2026 04:22:16 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092597"
+    "fetched_at": "2026-12-16T06:25:03.621811"
   },
   {
     "source": "rss",
@@ -621,31 +597,19 @@
     "published": "Wed, 16 Dec 2026 03:23:06 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092682"
+    "fetched_at": "2026-12-16T06:25:03.621889"
   },
   {
     "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Brazil’s Lula shrugs off China’s support for G20 text, saying it ‘votes the way it wants’",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/4a6ffab8-c652-4d46-9b83-beb74d027ba0_9b6fb1be.jpg?itok=qRACpB0F&v=1797391282",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3378245/brazils-lula-shrugs-chinas-support-g20-text-saying-it-votes-way-it-wants",
-    "published": "Wed, 16 Dec 2026 03:21:26 +0000",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Ukrainian forces fire about 8,200 munitions at Russin civilian sites last week — diplomat",
+    "thumbnail": null,
+    "url": "https://tass.com/politics/2235911",
+    "published": "Wed, 16 Dec 2026 09:22:53 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092712"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "With AI on the table, Trump and Xi sit down for private dinner as G20 ends",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/21743e6e-0c06-49c1-ac46-1022a1e9fdcc_58f37a74.jpg?itok=KrtdA_mY&v=1797387789",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends",
-    "published": "Wed, 16 Dec 2026 02:26:29 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.092766"
+    "fetched_at": "2026-12-16T06:25:06.197608"
   },
   {
     "source": "rss",
@@ -657,7 +621,7 @@
     "published": "Wed, 16 Dec 2026 07:20:00 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922565"
+    "fetched_at": "2026-12-16T06:25:06.197727"
   },
   {
     "source": "rss",
@@ -669,7 +633,7 @@
     "published": "Wed, 16 Dec 2026 06:41:01 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922635"
+    "fetched_at": "2026-12-16T06:25:06.197795"
   },
   {
     "source": "rss",
@@ -681,7 +645,7 @@
     "published": "Wed, 16 Dec 2026 05:56:00 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922730"
+    "fetched_at": "2026-12-16T06:25:06.197887"
   },
   {
     "source": "rss",
@@ -693,7 +657,7 @@
     "published": "Wed, 16 Dec 2026 05:00:00 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922802"
+    "fetched_at": "2026-12-16T06:25:06.197955"
   },
   {
     "source": "rss",
@@ -705,7 +669,7 @@
     "published": "Wed, 16 Dec 2026 03:26:01 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:49.922905"
+    "fetched_at": "2026-12-16T06:25:06.198067"
   },
   {
     "source": "rss",
@@ -717,7 +681,7 @@
     "published": "Mon, 14 Dec 2026 13:52:12 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.033001"
+    "fetched_at": "2026-12-16T06:25:06.314383"
   },
   {
     "source": "rss",
@@ -729,7 +693,7 @@
     "published": "Wed, 16 Dec 2026 05:09:41 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.951760"
+    "fetched_at": "2026-12-16T06:25:10.433550"
   },
   {
     "source": "rss",
@@ -741,7 +705,7 @@
     "published": "Wed, 16 Dec 2026 03:48:34 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.951925"
+    "fetched_at": "2026-12-16T06:25:10.433699"
   },
   {
     "source": "rss",
@@ -753,7 +717,7 @@
     "published": "Wed, 16 Dec 2026 02:09:22 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.952101"
+    "fetched_at": "2026-12-16T06:25:10.433867"
   },
   {
     "source": "rss",
@@ -765,7 +729,7 @@
     "published": "Wed, 16 Dec 2026 02:07:14 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.952129"
+    "fetched_at": "2026-12-16T06:25:10.433894"
   },
   {
     "source": "rss",
@@ -777,7 +741,7 @@
     "published": "Wed, 16 Dec 2026 11:21:00 +0900",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.089940"
+    "fetched_at": "2026-12-16T06:25:10.560727"
   },
   {
     "source": "rss",
@@ -789,7 +753,7 @@
     "published": "",
     "importance": 33,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.186785"
+    "fetched_at": "2026-12-16T06:25:03.704720"
   },
   {
     "source": "rss",
@@ -801,7 +765,7 @@
     "published": "",
     "importance": 33,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.186836"
+    "fetched_at": "2026-12-16T06:25:03.704759"
   },
   {
     "source": "rss",
@@ -813,19 +777,7 @@
     "published": "",
     "importance": 33,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.187018"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Japan regional banks' bond issuance soars sevenfold in funding race",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/business/markets/bonds/japan-regional-banks-bond-issuance-soars-sevenfold-in-funding-race",
-    "published": "",
-    "importance": 33,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:48.187079"
+    "fetched_at": "2026-12-16T06:25:03.704924"
   },
   {
     "source": "rss",
@@ -837,7 +789,7 @@
     "published": "Tue, 15 Dec 2026 23:01:19 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.538725"
+    "fetched_at": "2026-12-16T06:25:00.367138"
   },
   {
     "source": "rss",
@@ -849,7 +801,7 @@
     "published": "Tue, 15 Dec 2026 21:15:38 +0000",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716323"
+    "fetched_at": "2026-12-16T06:25:00.470021"
   },
   {
     "source": "rss",
@@ -861,7 +813,7 @@
     "published": "Tue, 15 Dec 2026 00:22:51 +0000",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:43.716556"
+    "fetched_at": "2026-12-16T06:25:00.470247"
   },
   {
     "source": "rss",
@@ -873,7 +825,7 @@
     "published": "Tue, 15 Dec 2026 09:00:44 -0500",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:44.382749"
+    "fetched_at": "2026-12-16T06:25:00.990755"
   },
   {
     "source": "rss",
@@ -885,7 +837,7 @@
     "published": "Tue, 15 Dec 2026 13:07:23 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:44.674211"
+    "fetched_at": "2026-12-16T06:25:01.248372"
   },
   {
     "source": "rss",
@@ -897,19 +849,7 @@
     "published": "Tue, 15 Dec 2026 15:06:25 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:44.674450"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "US signs trade deals with Vietnam and India at G20",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-    "published": "Tue, 15 Dec 2026 04:05:57 GMT",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:44.674496"
+    "fetched_at": "2026-12-16T06:25:01.248586"
   },
   {
     "source": "rss",
@@ -921,7 +861,7 @@
     "published": "Tue, 15 Dec 2026 21:00:50 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:45.311350"
+    "fetched_at": "2026-12-16T06:25:02.128133"
   },
   {
     "source": "rss",
@@ -933,7 +873,7 @@
     "published": "Tue, 15 Dec 2026 11:18:06 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032861"
+    "fetched_at": "2026-12-16T06:25:06.314245"
   },
   {
     "source": "rss",
@@ -945,7 +885,7 @@
     "published": "Tue, 15 Dec 2026 10:28:51 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032889"
+    "fetched_at": "2026-12-16T06:25:06.314272"
   },
   {
     "source": "rss",
@@ -957,7 +897,7 @@
     "published": "Tue, 15 Dec 2026 09:32:33 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.032915"
+    "fetched_at": "2026-12-16T06:25:06.314297"
   },
   {
     "source": "rss",
@@ -969,7 +909,7 @@
     "published": "Mon, 14 Dec 2026 13:30:15 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:50.033030"
+    "fetched_at": "2026-12-16T06:25:06.314410"
   },
   {
     "source": "rss",
@@ -981,7 +921,7 @@
     "published": "Tue, 15 Dec 2026 22:17:39 +0000",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.760039"
+    "fetched_at": "2026-12-16T06:25:10.216905"
   },
   {
     "source": "rss",
@@ -993,7 +933,7 @@
     "published": "Tue, 15 Dec 2026 03:32:36 +0000",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:53.760355"
+    "fetched_at": "2026-12-16T06:25:10.217219"
   },
   {
     "source": "rss",
@@ -1005,7 +945,7 @@
     "published": "Wed, 16 Dec 2026 00:39:00 +0900",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090012"
+    "fetched_at": "2026-12-16T06:25:10.560795"
   },
   {
     "source": "rss",
@@ -1017,7 +957,7 @@
     "published": "Tue, 15 Dec 2026 19:03:00 +0900",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090101"
+    "fetched_at": "2026-12-16T06:25:10.560880"
   },
   {
     "source": "rss",
@@ -1029,7 +969,7 @@
     "published": "Tue, 15 Dec 2026 22:18:00 +0900",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090185"
+    "fetched_at": "2026-12-16T06:25:10.560962"
   },
   {
     "source": "rss",
@@ -1041,7 +981,7 @@
     "published": "Tue, 15 Dec 2026 13:15:00 +0900",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-16T05:59:54.090299"
+    "fetched_at": "2026-12-16T06:25:10.561087"
   },
   {
     "source": "rss",
@@ -1053,7 +993,7 @@
     "published": "Wed, 16 Dec 2026 05:06:04 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.538615"
+    "fetched_at": "2026-12-16T06:25:00.367062"
   },
   {
     "source": "rss",
@@ -1065,7 +1005,7 @@
     "published": "Wed, 16 Dec 2026 05:15:00 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.538643"
+    "fetched_at": "2026-12-16T06:25:00.367089"
   },
   {
     "source": "rss",
@@ -1077,7 +1017,7 @@
     "published": "Wed, 16 Dec 2026 05:13:49 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.538671"
+    "fetched_at": "2026-12-16T06:25:00.367113"
   },
   {
     "source": "rss",
@@ -1089,19 +1029,19 @@
     "published": "Wed, 16 Dec 2026 05:00:00 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.538753"
+    "fetched_at": "2026-12-16T06:25:00.367164"
   },
   {
     "source": "rss",
     "category": "European Media",
     "outlet": "BBC News",
-    "title": "Tesco plans grocery deliveries by drone",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 16 Dec 2026 00:16:03 GMT",
+    "title": "Government to propose mandatory £150 fee on all households to fund BBC",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7613/live/c686d6b0-f8e9-11f1-a11e-7d1d67700488.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 05:59:53 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674156"
+    "fetched_at": "2026-12-16T06:25:01.248266"
   },
   {
     "source": "rss",
@@ -1113,7 +1053,7 @@
     "published": "Wed, 16 Dec 2026 05:00:06 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.311223"
+    "fetched_at": "2026-12-16T06:25:02.128014"
   },
   {
     "source": "rss",
@@ -1125,7 +1065,7 @@
     "published": "Wed, 16 Dec 2026 05:00:06 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.311250"
+    "fetched_at": "2026-12-16T06:25:02.128039"
   },
   {
     "source": "rss",
@@ -1134,10 +1074,10 @@
     "title": "Nvidia stock halves from October’s record high",
     "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7642ec6c-5379-4eb5-aa7a-34769268122d.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
     "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
-    "published": "Wed, 16 Dec 2026 04:54:18 GMT",
+    "published": "Wed, 16 Dec 2026 05:50:37 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.311325"
+    "fetched_at": "2026-12-16T06:25:02.128110"
   },
   {
     "source": "rss",
@@ -1149,7 +1089,7 @@
     "published": "Wed, 16 Dec 2026 10:03:06 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.279109"
+    "fetched_at": "2026-12-16T06:25:02.733433"
   },
   {
     "source": "rss",
@@ -1161,7 +1101,7 @@
     "published": "Wed, 16 Dec 2026 08:09:07 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.279149"
+    "fetched_at": "2026-12-16T06:25:02.733470"
   },
   {
     "source": "rss",
@@ -1173,7 +1113,19 @@
     "published": "Wed, 16 Dec 2026 07:45:07 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.279281"
+    "fetched_at": "2026-12-16T06:25:02.733594"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "Gold price forecast: Can it recover after worst year since 2013? Kitco expert says patience is your best trade right now",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/Gold_Markets_and_Time_1797400915547_jFGu_1797400928558_4HgP_957a9a87-a2e6-495e-ae68-dd7d2808b2e8_wacx.png",
+    "url": "https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html",
+    "published": "Wed, 16 Dec 2026 11:32:44 +0530",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:02.985696"
   },
   {
     "source": "rss",
@@ -1185,7 +1137,7 @@
     "published": "Wed, 16 Dec 2026 11:26:32 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516019"
+    "fetched_at": "2026-12-16T06:25:02.985728"
   },
   {
     "source": "rss",
@@ -1197,7 +1149,7 @@
     "published": "Wed, 16 Dec 2026 11:09:08 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516060"
+    "fetched_at": "2026-12-16T06:25:02.985762"
   },
   {
     "source": "rss",
@@ -1209,7 +1161,7 @@
     "published": "Wed, 16 Dec 2026 10:39:03 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516193"
+    "fetched_at": "2026-12-16T06:25:02.985881"
   },
   {
     "source": "rss",
@@ -1221,7 +1173,7 @@
     "published": "Wed, 16 Dec 2026 10:24:07 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516254"
+    "fetched_at": "2026-12-16T06:25:02.985939"
   },
   {
     "source": "rss",
@@ -1233,7 +1185,7 @@
     "published": "Wed, 16 Dec 2026 09:38:05 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516314"
+    "fetched_at": "2026-12-16T06:25:02.986009"
   },
   {
     "source": "rss",
@@ -1245,7 +1197,19 @@
     "published": "Wed, 16 Dec 2026 08:49:36 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.516418"
+    "fetched_at": "2026-12-16T06:25:02.986092"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "5 Hong Kong civil servants forced to retire under new procedures for underperformers",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/d043f8fa-2265-4ff4-8e98-7fa8c9de534e_604437f7.jpg?itok=1H3-1aLJ&v=1797401620",
+    "url": "https://www.scmp.com/news/hong-kong/politics/article/3378274/5-hong-kong-civil-servants-forced-retire-under-new-procedures-underperformers",
+    "published": "Wed, 16 Dec 2026 06:14:24 +0000",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:03.621542"
   },
   {
     "source": "rss",
@@ -1257,7 +1221,7 @@
     "published": "Wed, 16 Dec 2026 05:48:36 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092333"
+    "fetched_at": "2026-12-16T06:25:03.621592"
   },
   {
     "source": "rss",
@@ -1269,7 +1233,7 @@
     "published": "Wed, 16 Dec 2026 05:01:15 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092452"
+    "fetched_at": "2026-12-16T06:25:03.621676"
   },
   {
     "source": "rss",
@@ -1281,7 +1245,7 @@
     "published": "Wed, 16 Dec 2026 05:00:19 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092482"
+    "fetched_at": "2026-12-16T06:25:03.621704"
   },
   {
     "source": "rss",
@@ -1293,7 +1257,7 @@
     "published": "Wed, 16 Dec 2026 05:00:16 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092511"
+    "fetched_at": "2026-12-16T06:25:03.621731"
   },
   {
     "source": "rss",
@@ -1305,7 +1269,7 @@
     "published": "Wed, 16 Dec 2026 04:13:48 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092626"
+    "fetched_at": "2026-12-16T06:25:03.621838"
   },
   {
     "source": "rss",
@@ -1317,7 +1281,7 @@
     "published": "Wed, 16 Dec 2026 08:46:24 +0300",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:49.922479"
+    "fetched_at": "2026-12-16T06:25:06.197654"
   },
   {
     "source": "rss",
@@ -1329,7 +1293,7 @@
     "published": "Wed, 16 Dec 2026 06:13:01 +0300",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:49.922700"
+    "fetched_at": "2026-12-16T06:25:06.197858"
   },
   {
     "source": "rss",
@@ -1341,7 +1305,19 @@
     "published": "Wed, 16 Dec 2026 03:46:26 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.759936"
+    "fetched_at": "2026-12-16T06:25:10.216809"
+  },
+  {
+    "source": "rss",
+    "category": "Middle East",
+    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "title": "Death toll from India’s mine blast rises to at least 18",
+    "thumbnail": null,
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+    "published": "Wed, 16 Dec 2026 05:52:18 +0000",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:10.433508"
   },
   {
     "source": "rss",
@@ -1353,7 +1329,7 @@
     "published": "Wed, 16 Dec 2026 04:54:05 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.951798"
+    "fetched_at": "2026-12-16T06:25:10.433582"
   },
   {
     "source": "rss",
@@ -1365,7 +1341,7 @@
     "published": "Wed, 16 Dec 2026 04:49:01 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.951831"
+    "fetched_at": "2026-12-16T06:25:10.433611"
   },
   {
     "source": "rss",
@@ -1377,7 +1353,19 @@
     "published": "Wed, 16 Dec 2026 01:56:16 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.952161"
+    "fetched_at": "2026-12-16T06:25:10.433925"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
+    "published": "",
+    "importance": 27,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:03.704691"
   },
   {
     "source": "rss",
@@ -1389,7 +1377,7 @@
     "published": "",
     "importance": 27,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186814"
+    "fetched_at": "2026-12-16T06:25:03.704740"
   },
   {
     "source": "rss",
@@ -1401,7 +1389,7 @@
     "published": "",
     "importance": 27,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186897"
+    "fetched_at": "2026-12-16T06:25:03.704814"
   },
   {
     "source": "rss",
@@ -1413,7 +1401,7 @@
     "published": "Tue, 15 Dec 2026 02:21:05 GMT",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674473"
+    "fetched_at": "2026-12-16T06:25:01.248608"
   },
   {
     "source": "rss",
@@ -1425,7 +1413,7 @@
     "published": "Tue, 15 Dec 2026 04:15:36 GMT",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841638"
+    "fetched_at": "2026-12-16T06:25:04.901470"
   },
   {
     "source": "rss",
@@ -1437,7 +1425,7 @@
     "published": "Tue, 15 Dec 2026 09:38:00 +0900",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090327"
+    "fetched_at": "2026-12-16T06:25:10.561114"
   },
   {
     "source": "rss",
@@ -1449,7 +1437,7 @@
     "published": "Tue, 15 Dec 2026 06:43:00 +0900",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090357"
+    "fetched_at": "2026-12-16T06:25:10.561143"
   },
   {
     "source": "rss",
@@ -1461,7 +1449,7 @@
     "published": "Tue, 15 Dec 2026 10:02:23 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716239"
+    "fetched_at": "2026-12-16T06:25:00.469910"
   },
   {
     "source": "rss",
@@ -1473,7 +1461,7 @@
     "published": "Tue, 15 Dec 2026 23:16:17 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828656"
+    "fetched_at": "2026-12-16T06:25:00.582793"
   },
   {
     "source": "rss",
@@ -1485,7 +1473,19 @@
     "published": "Tue, 15 Dec 2026 16:13:49 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828694"
+    "fetched_at": "2026-12-16T06:25:00.582832"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "BBC News",
+    "title": "Tesco plans grocery deliveries by drone",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 16 Dec 2026 00:16:03 GMT",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:01.248322"
   },
   {
     "source": "rss",
@@ -1497,7 +1497,7 @@
     "published": "Tue, 15 Dec 2026 08:44:20 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674288"
+    "fetched_at": "2026-12-16T06:25:01.248447"
   },
   {
     "source": "rss",
@@ -1509,19 +1509,7 @@
     "published": "Tue, 15 Dec 2026 11:13:08 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841810"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Trump criticizes Zelensky’s leadership, says Kiev not seeking peace despite losing ground",
-    "thumbnail": null,
-    "url": "https://tass.com/world/2235861",
-    "published": "Wed, 16 Dec 2026 02:40:01 +0300",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:49.922970"
+    "fetched_at": "2026-12-16T06:25:04.901630"
   },
   {
     "source": "rss",
@@ -1533,7 +1521,7 @@
     "published": "Tue, 15 Dec 2026 17:03:26 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:50.032670"
+    "fetched_at": "2026-12-16T06:25:06.314057"
   },
   {
     "source": "rss",
@@ -1545,7 +1533,7 @@
     "published": "Tue, 15 Dec 2026 14:56:19 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:50.032772"
+    "fetched_at": "2026-12-16T06:25:06.314160"
   },
   {
     "source": "rss",
@@ -1557,7 +1545,7 @@
     "published": "Tue, 15 Dec 2026 13:30:17 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:50.032801"
+    "fetched_at": "2026-12-16T06:25:06.314188"
   },
   {
     "source": "rss",
@@ -1569,7 +1557,7 @@
     "published": "Tue, 15 Dec 2026 23:33:39 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760008"
+    "fetched_at": "2026-12-16T06:25:10.216877"
   },
   {
     "source": "rss",
@@ -1581,7 +1569,7 @@
     "published": "Tue, 15 Dec 2026 17:34:23 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760137"
+    "fetched_at": "2026-12-16T06:25:10.217011"
   },
   {
     "source": "rss",
@@ -1593,7 +1581,7 @@
     "published": "Tue, 15 Dec 2026 15:50:34 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760197"
+    "fetched_at": "2026-12-16T06:25:10.217068"
   },
   {
     "source": "rss",
@@ -1605,7 +1593,7 @@
     "published": "Wed, 16 Dec 2026 01:26:00 +0900",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.089977"
+    "fetched_at": "2026-12-16T06:25:10.560762"
   },
   {
     "source": "rss",
@@ -1617,7 +1605,7 @@
     "published": "Tue, 15 Dec 2026 23:01:00 +0900",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090130"
+    "fetched_at": "2026-12-16T06:25:10.560908"
   },
   {
     "source": "rss",
@@ -1629,7 +1617,7 @@
     "published": "Tue, 15 Dec 2026 17:58:00 +0900",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090272"
+    "fetched_at": "2026-12-16T06:25:10.561060"
   },
   {
     "source": "rss",
@@ -1641,7 +1629,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186877"
+    "fetched_at": "2026-12-16T06:25:03.704796"
   },
   {
     "source": "rss",
@@ -1653,7 +1641,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186917"
+    "fetched_at": "2026-12-16T06:25:03.704832"
   },
   {
     "source": "rss",
@@ -1665,7 +1653,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186958"
+    "fetched_at": "2026-12-16T06:25:03.704868"
   },
   {
     "source": "rss",
@@ -1677,7 +1665,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186978"
+    "fetched_at": "2026-12-16T06:25:03.704888"
   },
   {
     "source": "rss",
@@ -1689,7 +1677,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186998"
+    "fetched_at": "2026-12-16T06:25:03.704906"
   },
   {
     "source": "rss",
@@ -1701,7 +1689,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.187039"
+    "fetched_at": "2026-12-16T06:25:03.704943"
   },
   {
     "source": "rss",
@@ -1713,7 +1701,19 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.187059"
+    "fetched_at": "2026-12-16T06:25:03.704963"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "DP World's Potential Stake Sale in London Terminal (Video)",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+    "published": "Wed, 16 Dec 2026 06:21:16 GMT",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:00.366747"
   },
   {
     "source": "rss",
@@ -1725,7 +1725,7 @@
     "published": "Mon, 14 Dec 2026 19:59:00 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716479"
+    "fetched_at": "2026-12-16T06:25:00.470171"
   },
   {
     "source": "rss",
@@ -1737,7 +1737,7 @@
     "published": "Mon, 14 Dec 2026 13:28:09 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716504"
+    "fetched_at": "2026-12-16T06:25:00.470195"
   },
   {
     "source": "rss",
@@ -1749,7 +1749,7 @@
     "published": "Mon, 14 Dec 2026 18:31:39 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716529"
+    "fetched_at": "2026-12-16T06:25:00.470220"
   },
   {
     "source": "rss",
@@ -1761,7 +1761,7 @@
     "published": "Mon, 14 Dec 2026 21:18:33 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828811"
+    "fetched_at": "2026-12-16T06:25:00.582946"
   },
   {
     "source": "rss",
@@ -1773,7 +1773,7 @@
     "published": "Mon, 14 Dec 2026 14:35:08 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828840"
+    "fetched_at": "2026-12-16T06:25:00.582974"
   },
   {
     "source": "rss",
@@ -1785,7 +1785,7 @@
     "published": "Wed, 16 Dec 2026 05:55:59 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674124"
+    "fetched_at": "2026-12-16T06:25:01.248297"
   },
   {
     "source": "rss",
@@ -1797,7 +1797,7 @@
     "published": "Wed, 16 Dec 2026 03:00:46 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674184"
+    "fetched_at": "2026-12-16T06:25:01.248347"
   },
   {
     "source": "rss",
@@ -1809,7 +1809,7 @@
     "published": "Tue, 15 Dec 2026 00:03:13 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674262"
+    "fetched_at": "2026-12-16T06:25:01.248395"
   },
   {
     "source": "rss",
@@ -1821,19 +1821,19 @@
     "published": "Tue, 15 Dec 2026 04:23:32 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.507122"
+    "fetched_at": "2026-12-16T06:25:02.513547"
   },
   {
     "source": "rss",
-    "category": "Indian Media",
-    "outlet": "Economic Times",
-    "title": "Why are investors pouring money into gold and silver ETFs?",
-    "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
-    "published": "Wed, 16 Dec 2026 05:35:59 +0530",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Philippines’ Sara Duterte ‘at peace’ ahead of impeachment verdict",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/08d06e27-cc88-4bc2-bf4c-066406c4d5c4_13db5d73.jpg?itok=I_QVQ692&v=1797402185",
+    "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378276/philippines-sara-duterte-peace-ahead-impeachment-verdict",
+    "published": "Wed, 16 Dec 2026 06:23:12 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.279182"
+    "fetched_at": "2026-12-16T06:25:03.621508"
   },
   {
     "source": "rss",
@@ -1845,7 +1845,7 @@
     "published": "Wed, 16 Dec 2026 04:55:12 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092538"
+    "fetched_at": "2026-12-16T06:25:03.621755"
   },
   {
     "source": "rss",
@@ -1857,19 +1857,7 @@
     "published": "Wed, 16 Dec 2026 03:45:03 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092653"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Why Indonesia’s small sellers are skipping 12.12 shopping festival",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/15/bf900107-bb91-4e08-b768-64bacc8c3c21_adc6aec5.jpg?itok=aEi4E14B&v=1797328185",
-    "url": "https://www.scmp.com/week-asia/economics/article/3378174/why-indonesias-small-sellers-are-skipping-1212-shopping-festival",
-    "published": "Wed, 16 Dec 2026 02:30:09 +0000",
-    "importance": 20,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.092740"
+    "fetched_at": "2026-12-16T06:25:03.621864"
   },
   {
     "source": "rss",
@@ -1881,7 +1869,7 @@
     "published": "Wed, 16 Dec 2026 06:56:01 +0300",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:49.922600"
+    "fetched_at": "2026-12-16T06:25:06.197761"
   },
   {
     "source": "rss",
@@ -1893,7 +1881,7 @@
     "published": "Wed, 16 Dec 2026 06:23:00 +0300",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:49.922667"
+    "fetched_at": "2026-12-16T06:25:06.197827"
   },
   {
     "source": "rss",
@@ -1905,7 +1893,7 @@
     "published": "Wed, 16 Dec 2026 02:22:40 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.759974"
+    "fetched_at": "2026-12-16T06:25:10.216845"
   },
   {
     "source": "rss",
@@ -1917,7 +1905,7 @@
     "published": "Tue, 15 Dec 2026 04:55:49 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760320"
+    "fetched_at": "2026-12-16T06:25:10.217186"
   },
   {
     "source": "rss",
@@ -1929,7 +1917,7 @@
     "published": "Wed, 16 Dec 2026 04:44:00 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.951861"
+    "fetched_at": "2026-12-16T06:25:10.433638"
   },
   {
     "source": "rss",
@@ -1941,7 +1929,7 @@
     "published": "Wed, 16 Dec 2026 03:45:00 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.951954"
+    "fetched_at": "2026-12-16T06:25:10.433726"
   },
   {
     "source": "rss",
@@ -1953,7 +1941,7 @@
     "published": "Wed, 16 Dec 2026 03:24:06 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.951986"
+    "fetched_at": "2026-12-16T06:25:10.433757"
   },
   {
     "source": "rss",
@@ -1965,7 +1953,7 @@
     "published": "Wed, 16 Dec 2026 03:06:25 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.952018"
+    "fetched_at": "2026-12-16T06:25:10.433790"
   },
   {
     "source": "rss",
@@ -1977,7 +1965,7 @@
     "published": "Wed, 16 Dec 2026 02:56:01 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.952046"
+    "fetched_at": "2026-12-16T06:25:10.433816"
   },
   {
     "source": "rss",
@@ -1989,7 +1977,7 @@
     "published": "Wed, 16 Dec 2026 02:37:15 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.952072"
+    "fetched_at": "2026-12-16T06:25:10.433841"
   },
   {
     "source": "rss",
@@ -2001,7 +1989,7 @@
     "published": "Tue, 15 Dec 2026 13:35:00 +0900",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090217"
+    "fetched_at": "2026-12-16T06:25:10.561006"
   },
   {
     "source": "rss",
@@ -2013,7 +2001,7 @@
     "published": "Tue, 15 Dec 2026 05:11:00 +0900",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090246"
+    "fetched_at": "2026-12-16T06:25:10.561035"
   },
   {
     "source": "rss",
@@ -2025,7 +2013,7 @@
     "published": "Tue, 15 Dec 2026 18:50:11 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716293"
+    "fetched_at": "2026-12-16T06:25:00.469962"
   },
   {
     "source": "rss",
@@ -2037,7 +2025,7 @@
     "published": "Tue, 15 Dec 2026 18:26:50 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716351"
+    "fetched_at": "2026-12-16T06:25:00.470062"
   },
   {
     "source": "rss",
@@ -2049,7 +2037,7 @@
     "published": "Tue, 15 Dec 2026 07:28:17 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716382"
+    "fetched_at": "2026-12-16T06:25:00.470092"
   },
   {
     "source": "rss",
@@ -2061,7 +2049,7 @@
     "published": "Tue, 15 Dec 2026 16:20:26 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716422"
+    "fetched_at": "2026-12-16T06:25:00.470117"
   },
   {
     "source": "rss",
@@ -2073,7 +2061,7 @@
     "published": "Tue, 15 Dec 2026 21:01:20 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.716453"
+    "fetched_at": "2026-12-16T06:25:00.470146"
   },
   {
     "source": "rss",
@@ -2085,7 +2073,7 @@
     "published": "Tue, 15 Dec 2026 16:54:45 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828726"
+    "fetched_at": "2026-12-16T06:25:00.582863"
   },
   {
     "source": "rss",
@@ -2097,7 +2085,7 @@
     "published": "Tue, 15 Dec 2026 15:45:20 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828755"
+    "fetched_at": "2026-12-16T06:25:00.582892"
   },
   {
     "source": "rss",
@@ -2109,7 +2097,7 @@
     "published": "Tue, 15 Dec 2026 17:34:45 -0500",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.382710"
+    "fetched_at": "2026-12-16T06:25:00.990716"
   },
   {
     "source": "rss",
@@ -2121,7 +2109,7 @@
     "published": "Tue, 15 Dec 2026 16:46:39 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674238"
+    "fetched_at": "2026-12-16T06:25:01.248422"
   },
   {
     "source": "rss",
@@ -2133,7 +2121,7 @@
     "published": "Tue, 15 Dec 2026 14:06:38 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674337"
+    "fetched_at": "2026-12-16T06:25:01.248494"
   },
   {
     "source": "rss",
@@ -2145,7 +2133,7 @@
     "published": "Tue, 15 Dec 2026 13:46:54 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674361"
+    "fetched_at": "2026-12-16T06:25:01.248517"
   },
   {
     "source": "rss",
@@ -2157,7 +2145,7 @@
     "published": "Tue, 15 Dec 2026 14:30:22 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674385"
+    "fetched_at": "2026-12-16T06:25:01.248540"
   },
   {
     "source": "rss",
@@ -2169,7 +2157,7 @@
     "published": "Tue, 15 Dec 2026 13:31:51 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.674425"
+    "fetched_at": "2026-12-16T06:25:01.248562"
   },
   {
     "source": "rss",
@@ -2181,7 +2169,19 @@
     "published": "Tue, 15 Dec 2026 22:06:47 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.507083"
+    "fetched_at": "2026-12-16T06:25:02.513512"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "Economic Times",
+    "title": "Why are investors pouring money into gold and silver ETFs?",
+    "thumbnail": null,
+    "url": "https://economictimes.indiatimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
+    "published": "Wed, 16 Dec 2026 05:35:59 +0530",
+    "importance": 17,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-16T06:25:02.733501"
   },
   {
     "source": "rss",
@@ -2193,7 +2193,7 @@
     "published": "Wed, 16 Dec 2026 00:42:02 +0530",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:47.279245"
+    "fetched_at": "2026-12-16T06:25:02.733561"
   },
   {
     "source": "rss",
@@ -2205,7 +2205,7 @@
     "published": "Tue, 15 Dec 2026 19:46:48 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760069"
+    "fetched_at": "2026-12-16T06:25:10.216934"
   },
   {
     "source": "rss",
@@ -2217,7 +2217,7 @@
     "published": "Tue, 15 Dec 2026 19:43:05 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760106"
+    "fetched_at": "2026-12-16T06:25:10.216969"
   },
   {
     "source": "rss",
@@ -2229,7 +2229,7 @@
     "published": "Tue, 15 Dec 2026 11:58:41 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760227"
+    "fetched_at": "2026-12-16T06:25:10.217097"
   },
   {
     "source": "rss",
@@ -2241,7 +2241,7 @@
     "published": "Tue, 15 Dec 2026 10:47:40 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760255"
+    "fetched_at": "2026-12-16T06:25:10.217124"
   },
   {
     "source": "rss",
@@ -2253,7 +2253,7 @@
     "published": "Tue, 15 Dec 2026 09:50:29 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760287"
+    "fetched_at": "2026-12-16T06:25:10.217154"
   },
   {
     "source": "rss",
@@ -2265,7 +2265,7 @@
     "published": "Tue, 15 Dec 2026 23:29:00 +0900",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:54.090072"
+    "fetched_at": "2026-12-16T06:25:10.560853"
   },
   {
     "source": "rss",
@@ -2277,7 +2277,7 @@
     "published": "Sun, 13 Dec 2026 13:00:01 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828867"
+    "fetched_at": "2026-12-16T06:25:00.583011"
   },
   {
     "source": "rss",
@@ -2289,7 +2289,7 @@
     "published": "",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186856"
+    "fetched_at": "2026-12-16T06:25:03.704777"
   },
   {
     "source": "rss",
@@ -2301,7 +2301,7 @@
     "published": "",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.186937"
+    "fetched_at": "2026-12-16T06:25:03.704850"
   },
   {
     "source": "rss",
@@ -2313,7 +2313,7 @@
     "published": "Sun, 13 Dec 2026 08:56:48 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841710"
+    "fetched_at": "2026-12-16T06:25:04.901537"
   },
   {
     "source": "rss",
@@ -2325,7 +2325,7 @@
     "published": "Mon, 14 Dec 2026 19:25:52 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828782"
+    "fetched_at": "2026-12-16T06:25:00.582917"
   },
   {
     "source": "rss",
@@ -2337,7 +2337,7 @@
     "published": "Sat, 12 Dec 2026 12:00:01 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828897"
+    "fetched_at": "2026-12-16T06:25:00.583040"
   },
   {
     "source": "rss",
@@ -2349,7 +2349,7 @@
     "published": "Mon, 14 Dec 2026 19:11:56 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.507152"
+    "fetched_at": "2026-12-16T06:25:02.513575"
   },
   {
     "source": "rss",
@@ -2361,7 +2361,7 @@
     "published": "Mon, 14 Dec 2026 15:10:48 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:45.507180"
+    "fetched_at": "2026-12-16T06:25:02.513601"
   },
   {
     "source": "rss",
@@ -2373,7 +2373,7 @@
     "published": "Mon, 14 Dec 2026 15:25:18 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:50.032973"
+    "fetched_at": "2026-12-16T06:25:06.314352"
   },
   {
     "source": "rss",
@@ -2385,7 +2385,7 @@
     "published": "Tue, 15 Dec 2026 02:01:02 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:53.760392"
+    "fetched_at": "2026-12-16T06:25:10.217253"
   },
   {
     "source": "rss",
@@ -2397,7 +2397,7 @@
     "published": "Fri, 11 Dec 2026 09:17:23 GMT",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841786"
+    "fetched_at": "2026-12-16T06:25:04.901608"
   },
   {
     "source": "rss",
@@ -2409,7 +2409,7 @@
     "published": "Fri, 11 Dec 2026 12:00:01 GMT",
     "importance": 9,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.829039"
+    "fetched_at": "2026-12-16T06:25:00.583174"
   },
   {
     "source": "rss",
@@ -2421,7 +2421,7 @@
     "published": "Fri, 11 Dec 2026 11:04:59 GMT",
     "importance": 9,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841686"
+    "fetched_at": "2026-12-16T06:25:04.901514"
   },
   {
     "source": "rss",
@@ -2433,7 +2433,7 @@
     "published": "Fri, 11 Dec 2026 09:42:48 GMT",
     "importance": 9,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841736"
+    "fetched_at": "2026-12-16T06:25:04.901561"
   },
   {
     "source": "rss",
@@ -2445,7 +2445,7 @@
     "published": "Fri, 11 Dec 2026 09:08:26 GMT",
     "importance": 9,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841761"
+    "fetched_at": "2026-12-16T06:25:04.901584"
   },
   {
     "source": "rss",
@@ -2457,7 +2457,7 @@
     "published": "Sat, 12 Dec 2026 12:00:01 GMT",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828924"
+    "fetched_at": "2026-12-16T06:25:00.583066"
   },
   {
     "source": "rss",
@@ -2469,7 +2469,7 @@
     "published": "Fri, 11 Dec 2026 21:43:24 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828952"
+    "fetched_at": "2026-12-16T06:25:00.583094"
   },
   {
     "source": "rss",
@@ -2481,7 +2481,7 @@
     "published": "Fri, 11 Dec 2026 19:25:30 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.828979"
+    "fetched_at": "2026-12-16T06:25:00.583120"
   },
   {
     "source": "rss",
@@ -2493,7 +2493,7 @@
     "published": "Fri, 11 Dec 2026 21:41:41 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.829010"
+    "fetched_at": "2026-12-16T06:25:00.583147"
   },
   {
     "source": "rss",
@@ -2505,7 +2505,7 @@
     "published": "Fri, 11 Dec 2026 12:02:33 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841604"
+    "fetched_at": "2026-12-16T06:25:04.901435"
   },
   {
     "source": "rss",
@@ -2517,7 +2517,7 @@
     "published": "Fri, 11 Dec 2026 12:01:35 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841833"
+    "fetched_at": "2026-12-16T06:25:04.901652"
   },
   {
     "source": "rss",
@@ -2529,7 +2529,7 @@
     "published": "Fri, 11 Dec 2026 10:00:01 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:48.841856"
+    "fetched_at": "2026-12-16T06:25:04.901675"
   },
   {
     "source": "rss",
@@ -2541,7 +2541,7 @@
     "published": "Fri, 11 Dec 2026 09:00:01 GMT",
     "importance": 5,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:43.829066"
+    "fetched_at": "2026-12-16T06:25:00.583200"
   },
   {
     "source": "rss",
@@ -2553,6 +2553,6 @@
     "published": "Fri, 11 Dec 2026 13:23:32 -0500",
     "importance": 5,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-16T05:59:44.382779"
+    "fetched_at": "2026-12-16T06:25:00.990785"
   }
 ]
