@@ -1,63 +1,87 @@
 [
   {
     "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe379c5cb-5491-4005-8411-9b714c8b4bc7.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-    "published": "Sat, 26 Dec 2026 13:23:33 GMT",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "10 high dividend yield stocks for 2027: Coal India, REC, PTL Enterprises, Indian Oil and others to watch | List",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/dividend_yield_1798351275680_mQR9_1798351275878_7kHR_45545642-089b-4655-a94e-3950c254e86e_8z9B.png",
+    "url": "https://www.livemint.com/market/stock-market-news/10-high-dividend-yield-stocks-for-2027-coal-india-rec-ptl-enterprises-indian-oil-and-others-to-watch-list-11798349094508.html",
+    "published": "Sun, 27 Dec 2026 11:31:51 +0530",
     "importance": 68,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-26T17:58:17.945406"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Senior Russian diplomat sees Europeans seeking to derail Ukraine negotiation process",
-    "thumbnail": null,
-    "url": "https://tass.com/politics/2241525",
-    "published": "Sat, 26 Dec 2026 19:51:14 +0300",
-    "importance": 60,
-    "importanceLabel": "High",
-    "fetched_at": "2026-12-26T17:58:21.305578"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Latest ceasefire between Russia, Ukraine broadly held, Russian military says",
-    "thumbnail": null,
-    "url": "https://tass.com/defense/2241523",
-    "published": "Sat, 26 Dec 2026 19:12:56 +0300",
-    "importance": 60,
-    "importanceLabel": "High",
-    "fetched_at": "2026-12-26T17:58:21.305623"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Russia’s MFA awaits consensus-based, non-discriminatory decisions from UK’s G20 presidency",
-    "thumbnail": null,
-    "url": "https://tass.com/politics/2241507",
-    "published": "Sat, 26 Dec 2026 17:02:51 +0300",
-    "importance": 52,
-    "importanceLabel": "High",
-    "fetched_at": "2026-12-26T17:58:21.305695"
+    "fetched_at": "2026-12-27T06:58:33.172041"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "Cyberattacks surge: Can Wipro, HCLTech turn rising cyber threats into revenue growth? Experts decode opportunity",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/cyberattacks_1798273752884_0bAF_1798273753216_ezJl_eaf0e073-742d-46b8-bb96-3180624972cb_JATk.png",
-    "url": "https://www.livemint.com/market/stock-market-news/cyberattacks-surge-can-wipro-hcltech-turn-rising-cyber-threats-into-revenue-growth-experts-decode-opportunity-11798270890755.html",
-    "published": "Sat, 26 Dec 2026 14:02:27 +0530",
-    "importance": 51,
+    "title": "Stocks to buy under  ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/Sumeet_Bagadia_stock_recommendations_today_Nifty_1798347719910_OJey_1798347720139_0aDH_4a2e1c24-8e27-40e6-af65-e8666aa95864_BlfI.png",
+    "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-under-rs-100-paisalo-digital-inox-wind-ujjivan-small-finance-bank-by-sumeet-bagadia-targets-stoploss-11798347146519.html",
+    "published": "Sun, 27 Dec 2026 10:43:38 +0530",
+    "importance": 60,
     "importanceLabel": "High",
-    "fetched_at": "2026-12-26T17:58:19.037989"
+    "fetched_at": "2026-12-27T06:58:33.172080"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "Economic Times",
+    "title": "Dividends, buyback &amp; stock split alert: Indian Oil, Vedanta Aluminium and Hypersoft among stocks with record dates next week. Do you own any?",
+    "thumbnail": null,
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/dividends-buyback-stock-split-alert-indian-oil-vedanta-aluminium-and-hypersoft-among-stocks-with-record-dates-next-week-do-you-own-any/articleshow/137074665.cms",
+    "published": "Sun, 27 Dec 2026 09:32:46 +0530",
+    "importance": 52,
+    "importanceLabel": "High",
+    "fetched_at": "2026-12-27T06:58:32.955319"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "NATO ‘running’ toward war with Russia – retired US Army officer",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3064c285f540176f4968e2.jpg",
+    "url": "https://rt-english.com/news/650609-nato-heading-toward-war-with-russia-retired-us-lt-col/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sun, 27 Dec 2026 01:08:07 +0000",
+    "importance": 52,
+    "importanceLabel": "High",
+    "fetched_at": "2026-12-27T06:58:39.378605"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+    "published": "Sun, 27 Dec 2026 04:15:02 GMT",
+    "importance": 44,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.663349"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "US markets today: NVIDIA, Meta to Tesla — how Magnificent seven stocks performed in 2026 amid AI scrutiny",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/amg_1798295883793_WdDA_1798295884013_ozEg_e3452de4-18f9-4643-99a8-9c0cd49ec512_AEm4.png",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nvidia-meta-to-tesla-how-magnificent-seven-stocks-performed-in-2026-amid-ai-scrutiny-11798294896688.html",
+    "published": "Sun, 27 Dec 2026 10:17:13 +0530",
+    "importance": 44,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.172139"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "How China’s navy is teaming manned patrol planes with drones to hunt submarines",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/fe46a849-cf01-4306-a5d1-709bd0e306c3_8824c233.jpg?itok=2BZHaFNl&v=1798003524",
+    "url": "https://www.scmp.com/news/china/military/article/3379080/how-chinas-navy-teaming-manned-patrol-planes-drones-hunt-submarines",
+    "published": "Sun, 27 Dec 2026 04:00:07 +0000",
+    "importance": 44,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.933821"
   },
   {
     "source": "rss",
@@ -67,9 +91,9 @@
     "thumbnail": null,
     "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
     "published": "Sat, 26 Dec 2026 13:49:43 GMT",
-    "importance": 44,
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.692013"
+    "fetched_at": "2026-12-27T06:58:30.663459"
   },
   {
     "source": "rss",
@@ -79,285 +103,273 @@
     "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/US_Markets_Today_Xerox_Kodak_share_price_target_1798289567171_wcuL_1798289567370_Hdb6_dad68117-ad3b-4194-96fb-732c94ce1a74_fIbF.png",
     "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-anti-ai-stock-xerox-jumps-138-kodak-rises-25-in-6-straight-sessions-will-rally-continue-explained-11798288984688.html",
     "published": "Sat, 26 Dec 2026 19:03:50 +0530",
-    "importance": 44,
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037757"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "D-street's dividend darlings: 10 stocks that haven't missed a payout in 10 years - TCS, ITC, ONGC, NTPC, to Coal India",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Fghhhhh_1798278364990_XuBK_1798278378506_9rRt_c51d746e-4614-486a-b378-0890cd2f5355_97Zf.png",
-    "url": "https://www.livemint.com/market/stock-market-news/dstreets-dividend-darlings-10-stocks-that-havent-missed-a-payout-in-10-years-tcs-itc-ongc-ntpc-to-coal-india-11798277222908.html",
-    "published": "Sat, 26 Dec 2026 15:17:48 +0530",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037933"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Transline_Technologies_IPO_date_review_price_news_1798262663106_iyeM_1798262663237_9gLI_7cf9ae07-e029-498f-9fe7-d9900a49efa4_ONbA.png",
-    "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
-    "published": "Sat, 26 Dec 2026 11:21:55 +0530",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.038074"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/ae7a4643-ba2a-4059-bd27-abec113501a1_2dc034c6.jpg?itok=IuFQLtQ5&v=1798287180",
-    "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
-    "published": "Sat, 26 Dec 2026 12:53:10 +0000",
-    "importance": 44,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.627155"
+    "fetched_at": "2026-12-27T06:58:33.172330"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Russia strikes Ukrainian military targets with high precision weapons as ceasefire expires",
+    "title": "Dialogue with Russia needed to achieve peace in Ukraine — Finland’s President",
     "thumbnail": null,
-    "url": "https://tass.com/defense/2241477",
-    "published": "Sat, 26 Dec 2026 10:06:42 +0300",
-    "importance": 44,
+    "url": "https://tass.com/world/2241565",
+    "published": "Sun, 27 Dec 2026 03:06:57 +0300",
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305912"
+    "fetched_at": "2026-12-27T06:58:35.948149"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "OSCE provisionally approved chairing countries for 2027-2030 — Russian diplomat",
+    "thumbnail": null,
+    "url": "https://tass.com/politics/2241553",
+    "published": "Sun, 27 Dec 2026 01:00:00 +0300",
+    "importance": 37,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:35.948290"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "Latest Articles — The Moscow Times",
+    "title": "Polish Army Says Airspace Breached by Russian Drone",
+    "thumbnail": "https://static.themoscowtimes.com/image/og/d1/image-26-12-2026-at-20-28.jpg",
+    "url": "https://www.themoscowtimes.com/2026/12/26/polish-army-says-airspace-breached-by-russian-drone-a812621",
+    "published": "Sat, 26 Dec 2026 20:55:51 GMT",
+    "importance": 37,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:36.056660"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "China warns US AI chip curbs will spark global ‘chaos’",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f11302030272ea0346a62.jpg",
-    "url": "https://rt-english.com/news/650591-china-warns-us-chip-chaos/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 00:59:17 +0000",
-    "importance": 44,
+    "title": "Claims of Russian sabotage in Serbia ‘irresponsible’ – presidential front-runner",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3021c320302760b114b85d.jpg",
+    "url": "https://rt-english.com/news/650607-claims-of-russian-sabotage-in-serbia-irresponsible-presidential-front-runner/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 20:21:51 +0000",
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.741069"
+    "fetched_at": "2026-12-27T06:58:39.378661"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+    "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 16:39:26 +0000",
-    "importance": 44,
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 00:00:00 +0000",
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918311"
+    "fetched_at": "2026-12-27T06:58:39.583545"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Ukrainian war widow joins border guards after husband’s death",
+    "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:27:40 +0000",
-    "importance": 44,
+    "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+    "published": "Sat, 26 Dec 2026 23:26:07 +0000",
+    "importance": 37,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918424"
+    "fetched_at": "2026-12-27T06:58:39.583605"
   },
   {
     "source": "rss",
-    "category": "Middle East",
-    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-    "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:05:29 +0000",
-    "importance": 44,
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Inside Ukraine’s $12bn scam call centre industry",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fd8cbb6ed-e3d3-4808-9604-51fad979aa24.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+    "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918477"
+    "fetched_at": "2026-12-27T06:58:31.938534"
   },
   {
     "source": "rss",
-    "category": "Middle East",
-    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-    "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 14:30:37 +0000",
-    "importance": 44,
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fe708c7f9-2860-49af-8bb5-0d6af5bc02c4.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+    "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918534"
+    "fetched_at": "2026-12-27T06:58:31.938614"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F444e98a1-d8d1-47a3-a4b3-6809f4f6c0dc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:31.938653"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "Economic Times",
-    "title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+    "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
     "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/dividend-yield-history/slideshow/137057933.cms",
-    "published": "Sat, 26 Dec 2026 14:30:51 +0530",
-    "importance": 37,
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+    "published": "Sun, 27 Dec 2026 09:42:20 +0530",
+    "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:18.473392"
+    "fetched_at": "2026-12-27T06:58:32.955356"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "Economic Times",
+    "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+    "thumbnail": null,
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+    "published": "Sun, 27 Dec 2026 09:50:35 +0530",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:32.955381"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "Economic Times",
+    "title": "These 10 equity mutual funds lose in double digits in 2026. Part of your portfolio?",
+    "thumbnail": null,
+    "url": "https://economictimes.indiatimes.com/mf/analysis/these-10-equity-mutual-funds-lose-in-double-digits-in-2026-part-of-your-portfolio/slideshow/137075525.cms",
+    "published": "Sun, 27 Dec 2026 10:38:21 +0530",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:32.955430"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "Top 3 stocks to buy: Chola Finance, Hindustan Zinc, Divi's Lab by Sumeet Bagadia | Targets, stop-loss, market prediction",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Sumeet_Bagadia_stock_reccommmendations_today_Nifty_1798283308895_2e41_1798283309100_X4VT_45192f77-c1a5-413e-bcaa-a556d00aff1e_8WIO.png",
-    "url": "https://www.livemint.com/market/stock-market-news/top-3-stocks-to-buy-chola-finance-hindustan-zinc-divis-lab-by-sumeet-bagadia-targets-stop-loss-market-prediction-11798283018799.html",
-    "published": "Sat, 26 Dec 2026 17:12:35 +0530",
-    "importance": 37,
+    "title": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends PNB, Reliance, Ashok Leyland shares | Target, stop-loss",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/Ganesh_Dongre_Stock_recommendations_today_1798344618504_hdTp_1798344618709_olnf_07c3fdd1-ccbf-49d4-b034-4db7af798b36_VPfv.png",
+    "url": "https://www.livemint.com/market/stock-market-news/best-3-stocks-to-buy-ganesh-dongre-of-anand-rathi-recommends-pnb-reliance-ashok-leyland-shares-target-stoploss-11798344253466.html",
+    "published": "Sun, 27 Dec 2026 10:02:58 +0530",
+    "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037876"
+    "fetched_at": "2026-12-27T06:58:33.172166"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/socks_to_but_this_week_short_term_1798339555995_Cj7R_1798339562103_gqen_b70fca4d-740f-4fef-aae0-a5a4433ca580_pcK2.png",
+    "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+    "published": "Sun, 27 Dec 2026 08:23:21 +0530",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.172214"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/nvidia_stock_outlook_1798335825326_iJxn_1798335842163_CUV7_382bd703-5127-4d3f-999f-7ea077c0cb43_TKzR.png",
+    "url": "https://www.livemint.com/market/stock-market-news/us-markets-nvidia-stock-has-fallen-27-in-2026-but-wall-street-sees-69-upside-why-are-40-analysts-still-bullish-11798333713768.html",
+    "published": "Sun, 27 Dec 2026 07:18:09 +0530",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.172237"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Hong Kong hit by internet outage after 2006 Taiwan earthquake - SCMP archive",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/6437b199-c4f7-4ca5-8b20-d018315998ed_5efffc18.jpg?itok=VN1-mFNw&v=1796883528",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3377411/hong-kong-hit-internet-outage-after-2006-taiwan-earthquake-scmp-archive",
+    "published": "Sun, 27 Dec 2026 04:15:06 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.933776"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Hong Kong’s Livi Bank suspends FPS transfers on app after detecting ‘unusual activity’",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/b0349136-d97f-4822-8b28-5185fda90b50_7679c323.jpg?itok=zL816ahQ&v=1798342081",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379431/hong-kongs-livi-bank-suspends-fps-transfers-app-after-detecting-unusual-activity",
+    "published": "Sun, 27 Dec 2026 03:46:10 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.933846"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "China delivery rider adopts lost dog, makes it viral; owner demands pet back, share of profits",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/87a5c4aa-ce4e-4d13-8047-1acea47aa3be_e4134d0a.jpg?itok=ta50jUyM&v=1798338398",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379426/china-delivery-rider-adopts-lost-dog-makes-it-viral-owner-demands-pet-back-share-profits",
+    "published": "Sun, 27 Dec 2026 02:26:44 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:33.933930"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Air defenses down 87 Ukrainian drones over Russian regions overnight — top brass",
+    "title": "Austrians paying price for government’s energy short-sightedness — Russian ambassador",
     "thumbnail": null,
-    "url": "https://tass.com/defense/2241473",
-    "published": "Sat, 26 Dec 2026 10:08:14 +0300",
-    "importance": 37,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305883"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-    "published": "Sat, 26 Dec 2026 15:37:45 +0000",
+    "url": "https://tass.com/politics/2241601",
+    "published": "Sun, 27 Dec 2026 09:06:02 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.924497"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-    "published": "Sat, 26 Dec 2026 16:53:01 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.924526"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
-    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "published": "Sat, 26 Dec 2026 14:20:05 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.924585"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "What to Know About the Anti-Government Protests in Israel",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-    "published": "Sat, 26 Dec 2026 13:32:54 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.924688"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/forex_1798302026451_NaV0_1798302026659_lqMy_dac814be-4c33-4281-8601-8d9f9f26fbc2_5azP.png",
-    "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
-    "published": "Sat, 26 Dec 2026 21:51:29 +0530",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037657"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/stock_split_1798293634466_WSbW_1798293634603_Dekf_75dff341-1857-4835-8d27-8a7404bff84d_aCtr.png",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
-    "published": "Sat, 26 Dec 2026 19:32:18 +0530",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037696"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "Stock to buy under  ₹100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Highway_Infrastructure_share_price_Stocks_to_buy_1798286384366_7a4M_1798286384529_M7yu_4d2d93d0-f1cc-4ba2-a3ce-e0d5d18c7e31_w5FN.png",
-    "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-under-rs-100-up-65-in-6-months-highway-infra-share-retraces-14-from-52-week-high-opportunity-to-buy-11798286120442.html",
-    "published": "Sat, 26 Dec 2026 18:03:30 +0530",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037847"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Days may be numbered for Britain’s contentious post-Christmas fox hunts",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/5238858a-faec-4cc1-aa97-f4fbcd33c3cf_77dd389a.jpg?itok=bhM50MMa&v=1798303977",
-    "url": "https://www.scmp.com/news/world/europe/article/3379415/days-may-be-numbered-britains-contentious-post-christmas-fox-hunts",
-    "published": "Sat, 26 Dec 2026 16:59:03 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.626936"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/e4a33324-0603-4ef1-b04e-078cf0310e9b_8f6ab47d.jpg?itok=dw0YAroI&v=1798299141",
-    "url": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
-    "published": "Sat, 26 Dec 2026 15:32:26 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.626962"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Thai prime minister Anutin visits Hong Kong’s Che Kung Temple on private trip",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/848e5f5d-dd11-47b5-a4f0-4186712d521e_42dfa136.jpg?itok=hIB6iMxd&v=1798295349",
-    "url": "https://www.scmp.com/news/hong-kong/article/3379412/thai-prime-minister-anutin-visits-hong-kongs-che-kung-temple-private-trip",
-    "published": "Sat, 26 Dec 2026 14:42:32 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.627015"
+    "fetched_at": "2026-12-27T06:58:35.947886"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Zelensky confirms power facilities sustained damage in Ukraine",
+    "title": "Russian airlines to start receiving new domestic airplanes shortly — Rostec CEO",
     "thumbnail": null,
-    "url": "https://tass.com/world/2241527",
-    "published": "Sat, 26 Dec 2026 20:14:51 +0300",
+    "url": "https://tass.com/economy/2241597",
+    "published": "Sun, 27 Dec 2026 07:35:01 +0300",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305537"
+    "fetched_at": "2026-12-27T06:58:35.947924"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Police detained 29 protesters in Tel Aviv — press service",
+    "thumbnail": null,
+    "url": "https://tass.com/world/2241577",
+    "published": "Sun, 27 Dec 2026 04:52:01 +0300",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:35.947981"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Poland’s Rzeszow Airport resumes functioning after temporary closure",
+    "thumbnail": null,
+    "url": "https://tass.com/economy/2241573",
+    "published": "Sun, 27 Dec 2026 04:00:01 +0300",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:35.948053"
   },
   {
     "source": "rss",
@@ -369,55 +381,67 @@
     "published": "Fri, 25 Dec 2026 09:19:35 GMT",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.442945"
+    "fetched_at": "2026-12-27T06:58:36.056818"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "US lawmakers warn Trump against attacking Cuba",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b3099b520302775ba155946.jpg",
+    "url": "https://rt-english.com/news/650612-us-lawmakers-warn-trump-against/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sun, 27 Dec 2026 05:08:11 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:39.378506"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "Maldives permanently bans Israeli passport holders",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2fc25f20302760b114b84f.jpg",
+    "url": "https://rt-english.com/news/650603-maldives-permanently-bans-israeli-passport/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sun, 27 Dec 2026 05:02:00 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:39.378540"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "China warns US AI chip curbs will spark global ‘chaos’",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f11302030272ea0346a62.jpg",
+    "url": "https://rt-english.com/news/650591-china-warns-us-chip-chaos/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 00:59:17 +0000",
+    "importance": 36,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:39.378856"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+    "title": "Israel releases footage of deadly airstrike in southern Syria",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 16:55:29 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 04:11:01 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918282"
+    "fetched_at": "2026-12-27T06:58:39.583302"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Hezbollah supporters block Beirut airport road as protests resume",
+    "title": "Clashes erupt at anti-government protests in Israel",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:42:01 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 01:37:04 +0000",
     "importance": 36,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918396"
-  },
-  {
-    "source": "rss",
-    "category": "Middle East",
-    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-    "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 13:42:22 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918561"
-  },
-  {
-    "source": "rss",
-    "category": "Middle East",
-    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-    "thumbnail": null,
-    "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 13:13:59 +0000",
-    "importance": 36,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.918587"
+    "fetched_at": "2026-12-27T06:58:39.583478"
   },
   {
     "source": "rss",
@@ -429,19 +453,7 @@
     "published": "",
     "importance": 33,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.758243"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-    "published": "",
-    "importance": 33,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.758371"
+    "fetched_at": "2026-12-27T06:58:34.074426"
   },
   {
     "source": "rss",
@@ -453,7 +465,7 @@
     "published": "Thu, 24 Dec 2026 08:38:11 GMT",
     "importance": 33,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.443072"
+    "fetched_at": "2026-12-27T06:58:36.056931"
   },
   {
     "source": "rss",
@@ -465,7 +477,67 @@
     "published": "Sat, 26 Dec 2026 08:46:02 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:15.692074"
+    "fetched_at": "2026-12-27T06:58:30.663504"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+    "published": "Sun, 27 Dec 2026 00:02:46 +0000",
+    "importance": 31,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.842135"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+    "published": "Sat, 26 Dec 2026 18:51:15 +0000",
+    "importance": 31,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.842157"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+    "published": "Sat, 26 Dec 2026 14:20:05 +0000",
+    "importance": 31,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.842205"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "published": "Sat, 26 Dec 2026 13:32:54 +0000",
+    "importance": 31,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.842270"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+    "published": "Sat, 26 Dec 2026 22:26:50 +0000",
+    "importance": 31,
+    "importanceLabel": "Medium",
+    "fetched_at": "2026-12-27T06:58:30.842310"
   },
   {
     "source": "rss",
@@ -477,7 +549,7 @@
     "published": "Sat, 26 Dec 2026 09:50:53 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:17.024356"
+    "fetched_at": "2026-12-27T06:58:31.429737"
   },
   {
     "source": "rss",
@@ -489,163 +561,55 @@
     "published": "Fri, 25 Dec 2026 14:01:20 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:17.024381"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "The wild year in the world’s hottest stock market",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c500fe0-0235-47ba-9793-ebe78b1144fe.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 02:00:09 GMT",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:17.945337"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Finland says downed object was probably a Russian cruise missile",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffa93b913-b5db-46a6-bd31-58477dfa63bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-    "published": "Fri, 25 Dec 2026 23:29:11 GMT",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:17.945429"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fce50715b-6b9e-4120-8b04-213fc46b3213.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:17.945478"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "Economic Times",
-    "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-    "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/consistent-performers/slideshow/137056066.cms",
-    "published": "Sat, 26 Dec 2026 12:35:42 +0530",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:18.473271"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "Economic Times",
-    "title": "Quant Small Cap, Motilal Oswal Midcap among 5 equity funds with up to 23% 10-year SIP returns",
-    "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/mf/analysis/quant-small-cap-motilal-oswal-midcap-among-5-equity-funds-with-up-to-23-10-year-sip-returns/return-earned-on-monthly-mutual-fund-investments/slideshow/137057854.cms",
-    "published": "Sat, 26 Dec 2026 14:25:28 +0530",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:18.473332"
+    "fetched_at": "2026-12-27T06:58:31.429757"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "Reliance to acquire 52% stake in Hathway: How has the cable and broadband stock performed over years? Check returns",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Relaince_1798284023438_IpDj_1798284033180_LzHX_baf6e82d-f7ab-4f68-acec-826d7eb6a611_ax6U.png",
-    "url": "https://www.livemint.com/market/stock-market-news/reliance-to-acquire-52-stake-in-hathway-how-has-the-cable-and-broadband-stock-performed-over-years-check-returns-11798281544848.html",
-    "published": "Sat, 26 Dec 2026 16:51:48 +0530",
+    "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/forex_1798302026451_NaV0_1798302026659_lqMy_dac814be-4c33-4281-8601-8d9f9f26fbc2_5azP.png",
+    "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html",
+    "published": "Sat, 26 Dec 2026 21:51:29 +0530",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037905"
+    "fetched_at": "2026-12-27T06:58:33.172259"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "High dividend paying stock: Maharashtra Scooters name changed; check new scrip symbol on NSE",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/maharashtra_scooter_name_change_1798276788194_e1FS_1798276793572_JdoO_a697fbfb-4c4d-4248-a19f-4e6a5b018b65_xsgV.jpg",
-    "url": "https://www.livemint.com/market/stock-market-news/high-dividend-paying-stock-maharashtra-scooters-name-changed-check-new-scrip-symbol-on-nse-11798276389682.html",
-    "published": "Sat, 26 Dec 2026 14:52:50 +0530",
+    "title": "Stock split: Sunil Singhania's Abakkus portfolio stock to split into 5 shares, up 40% in 1 yr - Check record date, ratio",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/stock_split_1798293634466_WSbW_1798293634603_Dekf_75dff341-1857-4835-8d27-8a7404bff84d_aCtr.png",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-split-sunil-singhanias-abakkus-portfolio-stock-to-split-into-5-shares-up-40-in-1-yr-check-record-date-ratio-11798291556714.html",
+    "published": "Sat, 26 Dec 2026 19:32:18 +0530",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.037960"
+    "fetched_at": "2026-12-27T06:58:33.172282"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "717% rally in 5 yrs: Karur Vysya Bank stock in focus due mobile banking app services news - Here's what happened",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/karur_vysya_1798265075250_cwh9_1798265075830_00la_2e0d6705-2aef-4f3d-841c-faf8719e3cf5_SiYM.png",
-    "url": "https://www.livemint.com/market/stock-market-news/717-rally-in-5-yrs-karur-vysya-bank-stock-in-focus-due-mobile-banking-app-services-news-heres-what-happened-11798262889483.html",
-    "published": "Sat, 26 Dec 2026 11:35:10 +0530",
+    "title": "Stock to buy under  ₹100: Up 65% in 6 months! Highway Infra share retraces 14% from 52-week high; opportunity to buy?",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Highway_Infrastructure_share_price_Stocks_to_buy_1798286384366_7a4M_1798286384529_M7yu_4d2d93d0-f1cc-4ba2-a3ce-e0d5d18c7e31_w5FN.png",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-to-buy-under-rs-100-up-65-in-6-months-highway-infra-share-retraces-14-from-52-week-high-opportunity-to-buy-11798286120442.html",
+    "published": "Sat, 26 Dec 2026 18:03:30 +0530",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.038045"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Cousin of slain New York chef Jacky Liang to break news to his mother in China",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/17d5dfa1-dac4-4532-b190-4f386d62070b_e6a07e84.jpg?itok=lEarwU2D&v=1798282228",
-    "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
-    "published": "Sat, 26 Dec 2026 10:50:28 +0000",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:19.627205"
+    "fetched_at": "2026-12-27T06:58:33.172403"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Russian forces strictly observed ceasefire regime on December 24-26 — top brass",
+    "title": "Lebanese Armed Forces demanded Hezbollah reopen highway to Beirut Airport",
     "thumbnail": null,
-    "url": "https://tass.com/defense/2241503",
-    "published": "Sat, 26 Dec 2026 14:25:27 +0300",
+    "url": "https://tass.com/world/2241571",
+    "published": "Sun, 27 Dec 2026 03:53:00 +0300",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305760"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Russian military satellite delivered into target orbit - Defense Ministry",
-    "thumbnail": null,
-    "url": "https://tass.com/defense/2241501",
-    "published": "Sat, 26 Dec 2026 14:24:31 +0300",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305789"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Russian air defenses intercept 248 Ukrainian UAVs over past day — top brass",
-    "thumbnail": null,
-    "url": "https://tass.com/defense/2241499",
-    "published": "Sat, 26 Dec 2026 13:16:33 +0300",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305820"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Russian troops strike ship with supplies for Ukrainian army in Black Sea",
-    "thumbnail": null,
-    "url": "https://tass.com/defense/2241471",
-    "published": "Sat, 26 Dec 2026 10:06:04 +0300",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.305940"
+    "fetched_at": "2026-12-27T06:58:35.948085"
   },
   {
     "source": "rss",
@@ -657,211 +621,235 @@
     "published": "Sat, 26 Dec 2026 10:11:22 GMT",
     "importance": 31,
     "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:21.442791"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "US warship filmed off Cuba as fears of attack mount (VIDEO)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f587820302717660a184e.JPG",
-    "url": "https://rt-english.com/news/650593-cuba-us-warship-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 09:33:32 +0000",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:26.740942"
-  },
-  {
-    "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-24-223035.jpg",
-    "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
-    "published": "Sat, 26 Dec 2026 10:11:00 +0900",
-    "importance": 31,
-    "importanceLabel": "Medium",
-    "fetched_at": "2026-12-26T17:58:27.093997"
+    "fetched_at": "2026-12-27T06:58:36.056690"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Bloomberg Markets",
-    "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+    "title": "Serbia Votes to Pick President as Protest Movement Extends Power",
     "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-    "published": "Sat, 26 Dec 2026 15:56:42 GMT",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbia-votes-to-pick-president-as-protest-movement-extends-power",
+    "published": "Sun, 27 Dec 2026 06:00:00 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.691946"
+    "fetched_at": "2026-12-27T06:58:30.663258"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "NYT > World News",
-    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-    "thumbnail": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-    "published": "Sat, 26 Dec 2026 17:51:00 +0000",
+    "title": "Will Serbia’s New Government Take On Russia?",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+    "published": "Sun, 27 Dec 2026 05:01:22 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924457"
+    "fetched_at": "2026-12-27T06:58:30.842064"
   },
   {
     "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-    "published": "Sat, 26 Dec 2026 15:53:42 +0000",
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F895fe3a4-8b67-45b8-9fd2-dc1d59850072.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:20 GMT",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924664"
+    "fetched_at": "2026-12-27T06:58:31.938504"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "Economic Times",
+    "title": "Helios Flexi Cap and 4 other flexicap mutual funds deliver up to 15% annualised returns in 3 years",
+    "thumbnail": null,
+    "url": "https://economictimes.indiatimes.com/mf/analysis/helios-flexi-cap-and-4-other-flexicap-mutual-funds-deliver-up-to-15-annualised-returns-in-3-years/slideshow/137075340.cms",
+    "published": "Sun, 27 Dec 2026 10:27:50 +0530",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:32.955407"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/gold_1798293089001_DM0V_1798293089195_rFww_3c0a049f-f433-44df-8cea-371b72c2f698_uLLf.png",
-    "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
-    "published": "Sat, 26 Dec 2026 19:28:50 +0530",
+    "title": "Micron, SK hynix, Sandisk: After a 2026-27 rally, why memory stocks could face a tough year in 2028",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/memory_1798340686442_l2RM_1798340702940_L5Iq_98b1085e-eded-4d91-9021-36e9161661c8_lEEf.png",
+    "url": "https://www.livemint.com/market/stock-market-news/micron-sk-hynix-sandisk-after-a-2026-27-rally-why-memory-stocks-could-face-a-tough-year-in-2028-11798336474312.html",
+    "published": "Sun, 27 Dec 2026 08:36:18 +0530",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.037726"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/archean_chemical_1798290936102_2Okj_1798290936566_b4EO_3594120a-f412-4a0f-8479-d862b5839735_Ab6S.png",
-    "url": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html",
-    "published": "Sat, 26 Dec 2026 18:46:29 +0530",
-    "importance": 28,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.037785"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "mint - markets",
-    "title": "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Northern_Arc_1798289326898_kDWn_1798289327603_7yqv_a5b25099-22d4-431d-8ed2-256c5bcf840f_TZct.png",
-    "url": "https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html",
-    "published": "Sat, 26 Dec 2026 18:20:55 +0530",
-    "importance": 28,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.037814"
+    "fetched_at": "2026-12-27T06:58:33.172190"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting traveller access",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/9cf03b0b-4a0d-41cd-a58f-edc69d9f5a5d_d6dddb09.jpg?itok=aKXuGkPb&v=1798305616",
-    "url": "https://www.scmp.com/news/world/middle-east/article/3379416/hezbollah-stages-longest-sit-yet-outside-beirut-airport-disrupting-traveller-access",
-    "published": "Sat, 26 Dec 2026 17:21:52 +0000",
+    "title": "China recovers final volume of 2,300-year-old classical text from the US",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/fbc81158-1e2f-43eb-802a-8abaf48ee7e7_f14e11b7.jpg?itok=j20Q-QXC&v=1798352432",
+    "url": "https://www.scmp.com/news/china/politics/article/3379440/china-recovers-final-volume-2300-year-old-classical-text-us",
+    "published": "Sun, 27 Dec 2026 06:20:40 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.626903"
+    "fetched_at": "2026-12-27T06:58:33.933648"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Japan boy, 3, found dead in ditch during kindergarten trip",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/ebfea0d2-f5a7-44bf-acb7-11d9384aa080_82bc23fa.jpg?itok=tiL9_pA4&v=1798294289",
-    "url": "https://www.scmp.com/news/asia/east-asia/article/3379411/japan-boy-3-found-dead-ditch-during-kindergarten-trip",
-    "published": "Sat, 26 Dec 2026 14:11:37 +0000",
+    "title": "Don’t rely too much on AI, says entrepreneur who rebuilt late activist Webb’s database",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/1e296c5a-afba-4708-92b3-0da89db81846_b0321547.jpg?itok=_AN7VsY5&v=1798339371",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379429/dont-rely-too-much-ai-says-entrepreneur-who-rebuilt-late-activist-webbs-database",
+    "published": "Sun, 27 Dec 2026 06:18:23 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627038"
+    "fetched_at": "2026-12-27T06:58:33.933682"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Hong Kong food fair draws Boxing Day crowds, but not all stall holders are smiling",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/e6637213-d26b-4a4e-8b03-b6cec7f932a8_b90eb654.jpg?itok=JaatlqpB&v=1798289065",
-    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379409/hong-kong-food-fair-draws-boxing-day-crowds-not-all-stall-holders-are-smiling",
-    "published": "Sat, 26 Dec 2026 12:59:18 +0000",
+    "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/dec71823-f367-4b87-be6f-7887537ed339_915abdf6.jpg?itok=b9q4lvkS&v=1797560480",
+    "url": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+    "published": "Sun, 27 Dec 2026 03:20:06 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627129"
+    "fetched_at": "2026-12-27T06:58:33.933870"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Escaping to the Chinese countryside to feel we have arrived",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0f039516-a9f9-4738-a5f5-8a9e7dc0b870_f9d4a8f3.jpg?itok=RcH6y7Yg&v=1797992381",
+    "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+    "published": "Sun, 27 Dec 2026 01:30:07 +0000",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.933949"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Can Hong Kong’s drone shows scale new heights with end of ‘Symphony of Lights’?",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/625fdf3c-8901-4be7-8b64-aa1a3dffd383_952e7008.jpg?itok=OkL5b92C&v=1798262750",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379383/can-hong-kongs-drone-shows-scale-new-heights-end-symphony-lights",
+    "published": "Sun, 27 Dec 2026 01:00:11 +0000",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.933971"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Two tankers supported by US fighter jets hit mines in Hormuz Strait — IRCG",
+    "title": "London eyeing extension of second loan to Kiev backed by Russian assets — PM",
     "thumbnail": null,
-    "url": "https://tass.com/world/2241505",
-    "published": "Sat, 26 Dec 2026 16:44:45 +0300",
+    "url": "https://tass.com/world/2241575",
+    "published": "Sun, 27 Dec 2026 04:22:00 +0300",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.305727"
+    "fetched_at": "2026-12-27T06:58:35.948017"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "EU won’t tolerate Serbia’s ‘excellent relations’ with Russia – official",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2fbc9a20302760b114b844.jpg",
-    "url": "https://rt-english.com/news/650602-eu-wont-tolerate-serbia-relations-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 13:14:38 +0000",
+    "title": "Israel kills top Hezbollah commander (VIDEOS)",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b304d4f85f5401e5a273334.jpg",
+    "url": "https://rt-english.com/news/650611-israel-claims-strike-hezbollah-commander/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sun, 27 Dec 2026 02:08:11 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.740910"
+    "fetched_at": "2026-12-27T06:58:39.378565"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+    "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 17:05:04 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:44:05 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918253"
+    "fetched_at": "2026-12-27T06:58:39.583353"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+    "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:46:05 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:21:40 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918343"
+    "fetched_at": "2026-12-27T06:58:39.583380"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+    "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:13:38 +0000",
+    "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:11:59 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918450"
+    "fetched_at": "2026-12-27T06:58:39.583407"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "What to expect as Serbia heads to key presidential election?",
+    "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 13:00:57 +0000",
+    "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 02:30:37 +0000",
     "importance": 28,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918612"
+    "fetched_at": "2026-12-27T06:58:39.583432"
+  },
+  {
+    "source": "rss",
+    "category": "Middle East",
+    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+    "thumbnail": null,
+    "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 01:53:44 +0000",
+    "importance": 28,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.583456"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "In Focus: Thai-Cambodian border, a year after latest ceasefire",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
+    "published": "",
+    "importance": 27,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074269"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
+    "published": "",
+    "importance": 27,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074300"
   },
   {
     "source": "rss",
@@ -873,43 +861,7 @@
     "published": "",
     "importance": 27,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758116"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Japan automakers log record China investment deficit as sales drop",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-    "published": "",
-    "importance": 27,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758334"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-    "published": "Fri, 25 Dec 2026 17:47:16 +0000",
-    "importance": 25,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924716"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 19:16:27 GMT",
-    "importance": 25,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024453"
+    "fetched_at": "2026-12-27T06:58:34.074331"
   },
   {
     "source": "rss",
@@ -921,55 +873,43 @@
     "published": "Fri, 25 Dec 2026 12:09:01 GMT",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442875"
+    "fetched_at": "2026-12-27T06:58:36.056757"
   },
   {
     "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "Israeli strikes shatter Christmas calm in southern Lebanon (VIDEO)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e653885f5400bc40296ce.png",
-    "url": "https://rt-english.com/news/650570-lebanon-israel-christmas-truce/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 14:25:34 +0000",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-24-223035.jpg",
+    "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
+    "published": "Sat, 26 Dec 2026 10:11:00 +0900",
     "importance": 25,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741303"
+    "fetched_at": "2026-12-27T06:58:39.717120"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Bloomberg Markets",
-    "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+    "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
     "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-    "published": "Sat, 26 Dec 2026 04:13:19 GMT",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+    "published": "Sat, 26 Dec 2026 15:56:42 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.692121"
+    "fetched_at": "2026-12-27T06:58:30.663417"
   },
   {
     "source": "rss",
     "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-    "published": "Fri, 25 Dec 2026 22:13:06 GMT",
+    "outlet": "NYT > World News",
+    "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+    "thumbnail": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "published": "Sat, 26 Dec 2026 17:51:00 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.692150"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Bloomberg Markets",
-    "title": "Charley Ellis on the Power of Compounding",
-    "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-    "published": "Fri, 25 Dec 2026 22:01:32 GMT",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.692177"
+    "fetched_at": "2026-12-27T06:58:30.842108"
   },
   {
     "source": "rss",
@@ -978,34 +918,10 @@
     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
     "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-    "published": "Sat, 26 Dec 2026 10:54:18 +0000",
+    "published": "Sat, 26 Dec 2026 22:27:05 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924640"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "China on course for $300bn tax record after crackdown on wealthy",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34d2e9ed-1632-4b01-943a-9076308513bf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945500"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Luxury yachts prove no safe harbour from cyber attack",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9ccaef0c-c885-4851-af15-8da8da26f0bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 05:00:10 GMT",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945522"
+    "fetched_at": "2026-12-27T06:58:30.842249"
   },
   {
     "source": "rss",
@@ -1017,67 +933,103 @@
     "published": "Sat, 26 Dec 2026 15:07:44 +0530",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:18.473234"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "Economic Times",
-    "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
-    "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/liquor-stocks/slideshow/137059253.cms",
-    "published": "Sat, 26 Dec 2026 15:36:51 +0530",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:18.473301"
-  },
-  {
-    "source": "rss",
-    "category": "Indian Media",
-    "outlet": "Economic Times",
-    "title": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
-    "thumbnail": null,
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-400-returns-in-2026/defence-bets/slideshow/137057726.cms",
-    "published": "Sat, 26 Dec 2026 14:18:48 +0530",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:18.473362"
+    "fetched_at": "2026-12-27T06:58:32.955454"
   },
   {
     "source": "rss",
     "category": "Indian Media",
     "outlet": "mint - markets",
-    "title": "Nifty prediction for Monday: Experts see further downside towards 25,000; check support and resistance levels next week",
-    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Nifty_Prediction_Monday_Dec_28_1798267907402_cRUp_1798267915656_xoPR_e91a03aa-e118-4fc1-9d0b-33d2b69d890e_9DEy.png",
-    "url": "https://www.livemint.com/market/stock-market-news/nifty-prediction-for-monday-experts-see-further-downside-towards-25-000-check-support-and-resistance-levels-next-week-11798267489775.html",
-    "published": "Sat, 26 Dec 2026 12:27:07 +0530",
+    "title": "Gold vs Silver in 2027: Which precious metal could outperform as interest rates stay high and growth slows?",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/gold_1798293089001_DM0V_1798293089195_rFww_3c0a049f-f433-44df-8cea-371b72c2f698_uLLf.png",
+    "url": "https://www.livemint.com/market/commodities/gold-vs-silver-in-2027-which-precious-metal-could-outperform-as-interest-rates-stay-high-and-growth-slows-11798288601262.html",
+    "published": "Sat, 26 Dec 2026 19:28:50 +0530",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.038017"
+    "fetched_at": "2026-12-27T06:58:33.172306"
   },
   {
     "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Chinese finger-dancer draws national fame as young fans rally behind viral act",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/a3ba3f04-b985-4582-8502-46f10b5ef723_026d4ac2.jpg?itok=GmUMK8xN&v=1798267661",
-    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379389/chinese-finger-dancer-draws-national-fame-young-fans-rally-behind-viral-act",
-    "published": "Sat, 26 Dec 2026 10:00:10 +0000",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "32% rally in one month: JM Financial sees up to 22% upside in specialty chemical stock - Check returns, target price",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/archean_chemical_1798290936102_2Okj_1798290936566_b4EO_3594120a-f412-4a0f-8479-d862b5839735_Ab6S.png",
+    "url": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html",
+    "published": "Sat, 26 Dec 2026 18:46:29 +0530",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627260"
+    "fetched_at": "2026-12-27T06:58:33.172353"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "Ashish Dhawan portfolio stock down 21% in 3 months but Motilal Oswal sees 37% returns ahead - Do you own? Target price",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/26/1600x900/logo/Northern_Arc_1798289326898_kDWn_1798289327603_7yqv_a5b25099-22d4-431d-8ed2-256c5bcf840f_TZct.png",
+    "url": "https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html",
+    "published": "Sat, 26 Dec 2026 18:20:55 +0530",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.172377"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Tourists allegedly spot US warship near Cuba — Reuters",
+    "title": "Sixty-seven people injured after protest action in Tel Aviv",
     "thumbnail": null,
-    "url": "https://tass.com/world/2241479",
-    "published": "Sat, 26 Dec 2026 12:28:21 +0300",
+    "url": "https://tass.com/world/2241567",
+    "published": "Sun, 27 Dec 2026 03:10:01 +0300",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.305850"
+    "fetched_at": "2026-12-27T06:58:35.948114"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Russian Ministry of Emergencies saved and evacuated over 230,000 people in 2026",
+    "thumbnail": null,
+    "url": "https://tass.com/society/2241561",
+    "published": "Sun, 27 Dec 2026 02:15:00 +0300",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:35.948197"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Early presidential election to be held in Serbia",
+    "thumbnail": null,
+    "url": "https://tass.com/world/2241559",
+    "published": "Sun, 27 Dec 2026 02:10:01 +0300",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:35.948218"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "IDF removes claim of Hezbollah chief of staff's elimination from strike statement",
+    "thumbnail": null,
+    "url": "https://tass.com/world/2241557",
+    "published": "Sun, 27 Dec 2026 01:30:00 +0300",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:35.948242"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "TASS",
+    "title": "Moscow airports resumed their operations",
+    "thumbnail": null,
+    "url": "https://tass.com/economy/2241555",
+    "published": "Sun, 27 Dec 2026 01:23:01 +0300",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:35.948263"
   },
   {
     "source": "rss",
@@ -1089,7 +1041,43 @@
     "published": "Thu, 24 Dec 2026 14:26:48 GMT",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442998"
+    "fetched_at": "2026-12-27T06:58:36.056867"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "Netanyahu supporters clash with mounted police in Tel Aviv (VIDEOS)",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b30390120302778276fb0f2.jpg",
+    "url": "https://rt-english.com/news/650610-israel-clashes-tel-aviv/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 22:02:37 +0000",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.378630"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "EU won’t tolerate Serbia’s ‘excellent relations’ with Russia – official",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2fbc9a20302760b114b844.jpg",
+    "url": "https://rt-english.com/news/650602-eu-wont-tolerate-serbia-relations-russia/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 13:14:38 +0000",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.378728"
+  },
+  {
+    "source": "rss",
+    "category": "Russian Media",
+    "outlet": "RT World News",
+    "title": "US floating base filmed off Cuba as fears of attack mount (VIDEO)",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f587820302717660a184e.JPG",
+    "url": "https://rt-english.com/news/650593-cuba-us-warship-trump/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 09:33:32 +0000",
+    "importance": 24,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.378752"
   },
   {
     "source": "rss",
@@ -1101,43 +1089,31 @@
     "published": "Sat, 26 Dec 2026 09:02:24 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.740975"
+    "fetched_at": "2026-12-27T06:58:39.378779"
   },
   {
     "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "Tehran celebrates Christmas despite war and economic hardship (VIDEO)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e873885f5400bc40296e6.png",
-    "url": "https://rt-english.com/news/650581-tehran-celebrates-christmas-despite-war-economic-hardship/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 04:53:17 +0000",
+    "category": "Middle East",
+    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+    "thumbnail": null,
+    "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 00:00:02 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741005"
+    "fetched_at": "2026-12-27T06:58:39.583522"
   },
   {
     "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "Trump teases decision on Cuba operation in ‘next couple of weeks’",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e881e2030276a4d413e2e.jpg",
-    "url": "https://rt-english.com/news/650582-trump-teases-decision-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 21:25:11 +0000",
+    "category": "Middle East",
+    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+    "thumbnail": null,
+    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+    "published": "Sat, 26 Dec 2026 23:53:03 +0000",
     "importance": 24,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741121"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "What Türkiye risks by giving up Russian S-400s for Trump’s F-35 promises",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2eb908203027722148bf2a.jpg",
-    "url": "https://rt-english.com/news/650580-turkiye-russia-us-f35-s400/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 19:17:29 +0000",
-    "importance": 24,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741184"
+    "fetched_at": "2026-12-27T06:58:39.583568"
   },
   {
     "source": "rss",
@@ -1149,7 +1125,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758187"
+    "fetched_at": "2026-12-27T06:58:34.074380"
   },
   {
     "source": "rss",
@@ -1161,7 +1137,7 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758206"
+    "fetched_at": "2026-12-27T06:58:34.074396"
   },
   {
     "source": "rss",
@@ -1173,139 +1149,55 @@
     "published": "",
     "importance": 21,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758262"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
-    "published": "",
-    "importance": 21,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758315"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Thai Airways appoints company veteran as first female CEO",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-    "published": "",
-    "importance": 21,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758352"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "10 ways Asia could come unstuck in 2027",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-    "published": "",
-    "importance": 21,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758387"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "Latest Articles — The Moscow Times",
-    "title": "Kremlin Says Europe Can ‘Hardly’ Mediate Ukraine Talks",
-    "thumbnail": "https://static.themoscowtimes.com/image/og/54/2026-12-16t201310z-739274630-rc209pajuheq-rtrmadp-3-ukraine.jpg",
-    "url": "https://www.themoscowtimes.com/2026/12/23/kremlin-says-europe-can-hardly-mediate-ukraine-talks-a812606",
-    "published": "Wed, 23 Dec 2026 15:06:27 GMT",
-    "importance": 21,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.443166"
+    "fetched_at": "2026-12-27T06:58:34.074442"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Bloomberg Markets",
-    "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+    "title": "Malaysia’s UMNO Leader Says Party Will Rejoin Government",
     "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-    "published": "Sat, 26 Dec 2026 14:43:11 GMT",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
+    "published": "Sun, 27 Dec 2026 05:51:42 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.691984"
+    "fetched_at": "2026-12-27T06:58:30.663298"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Bloomberg Markets",
-    "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+    "title": "Botswana Minister on De Beers and Diamond Outlook",
     "thumbnail": null,
-    "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-    "published": "Sat, 26 Dec 2026 12:50:24 GMT",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+    "published": "Sun, 27 Dec 2026 05:00:32 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.692043"
+    "fetched_at": "2026-12-27T06:58:30.663323"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "NYT > World News",
-    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-    "published": "Sat, 26 Dec 2026 15:33:20 +0000",
+    "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-dispatch-glzh/10int-china-dispatch-glzh-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+    "published": "Sun, 27 Dec 2026 05:01:10 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924612"
+    "fetched_at": "2026-12-27T06:58:30.842034"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "NYT > World News",
-    "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-    "published": "Sat, 26 Dec 2026 15:45:54 +0000",
+    "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-pope-prevost-01-mqhf/27int-pope-prevost-01-mqhf-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+    "published": "Sun, 27 Dec 2026 05:01:17 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924740"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-    "published": "Sat, 26 Dec 2026 15:50:13 +0000",
-    "importance": 20,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924785"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "NYT > World News",
-    "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25in-russia-new-cpzh/25in-russia-new-cpzh-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-    "published": "Fri, 25 Dec 2026 05:01:28 +0000",
-    "importance": 20,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924812"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "Boxing Day sales off to steady start, early data suggests",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-    "published": "Sat, 26 Dec 2026 16:51:44 GMT",
-    "importance": 20,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024320"
+    "fetched_at": "2026-12-27T06:58:30.842087"
   },
   {
     "source": "rss",
@@ -1317,7 +1209,19 @@
     "published": "Thu, 24 Dec 2026 15:28:06 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024407"
+    "fetched_at": "2026-12-27T06:58:31.429791"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "BBC News",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.429830"
   },
   {
     "source": "rss",
@@ -1329,79 +1233,151 @@
     "published": "Thu, 24 Dec 2026 14:25:11 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024500"
+    "fetched_at": "2026-12-27T06:58:31.429869"
   },
   {
     "source": "rss",
     "category": "European Media",
     "outlet": "International homepage",
-    "title": "Global real house prices suffer longest losing streak since 2008",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fc4ab6c58-6c2a-44c6-8ca1-05f0bbfa1cec.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 14:00:09 GMT",
+    "title": "Japan’s infrastructure ‘time bombs’",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F717f6254-ffa4-470d-b009-b3f49177b591.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 02:00:10 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945302"
+    "fetched_at": "2026-12-27T06:58:31.938555"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Can a bit more discipline liberate me in 2027?",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F7d057084-6e72-40a8-9660-121efa0bb960.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.938573"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Gazans repay loans for destroyed homes",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fa9cd168b-c237-4011-8996-c598e1f4bb22.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.938631"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "International homepage",
+    "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f9b7db9-8fb1-4d74-b1d7-6ff710244dac.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+    "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+    "published": "Sun, 27 Dec 2026 02:00:10 GMT",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.938672"
+  },
+  {
+    "source": "rss",
+    "category": "Indian Media",
+    "outlet": "mint - markets",
+    "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
+    "thumbnail": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/gold_silver_outlook_1798347617726_nS2J_1798347617894_Z4F4_545d81bc-d411-4957-9ec0-8d92f6801b89_CFu0.png",
+    "url": "https://www.livemint.com/market/commodities/gold-silver-price-forecast-bullion-rises-ahead-of-new-year-will-precious-metals-shine-brighter-in-2027-experts-view-11798345915117.html",
+    "published": "Sun, 27 Dec 2026 10:31:47 +0530",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.172109"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/197d1f37-2c48-43f1-b25f-7b2fe315a3d6_de957176.jpg?itok=uc2tYrWx&v=1798307122",
-    "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
-    "published": "Sat, 26 Dec 2026 17:46:58 +0000",
+    "title": "Hangzhou Wahaha heiress Kelly Zong Fuli resurfaces after inheritance feud",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/17c4df88-033b-4f1d-bbb1-4babdc11deda_74610c8f.jpg?itok=AhnMm39e&v=1798281839",
+    "url": "https://www.scmp.com/business/money/wealth/article/3379402/hangzhou-wahaha-heiress-kelly-zong-fuli-resurfaces-after-inheritance-feud",
+    "published": "Sun, 27 Dec 2026 06:00:13 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.626868"
+    "fetched_at": "2026-12-27T06:58:33.933706"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Fire at Brazil retirement home kills at least 14 on Christmas Day",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/aa9942df-d5d8-44a0-b182-6f23c1fcd944_9f78ec26.jpg?itok=grEAsPBQ&v=1798298747",
-    "url": "https://www.scmp.com/news/world/americas/article/3379413/fire-brazil-retirement-home-kills-14-people",
-    "published": "Sat, 26 Dec 2026 15:25:56 +0000",
+    "title": "Hong Kong must adopt ‘bottom-line thinking’ to weather global risks: Paul Chan",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/e48f42ad-f90d-4330-a442-0d9c652ff6cb_14ff8cb8.jpg?itok=k44g8NZa&v=1798345662",
+    "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379436/hong-kong-must-adopt-bottom-line-thinking-weather-global-risks-paul-chan",
+    "published": "Sun, 27 Dec 2026 04:31:45 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.626986"
+    "fetched_at": "2026-12-27T06:58:33.933731"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "In the final 2 years of Xi-Trump, what can they do for each other?",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/cb7bbdb7-4095-41cf-bee9-77023ee749ae_3a582531.jpg?itok=8uXg8GbK&v=1798269744",
-    "url": "https://www.scmp.com/news/china/diplomacy/article/3379392/final-two-years-xi-trump-what-can-they-do-each-other",
-    "published": "Sat, 26 Dec 2026 14:00:08 +0000",
+    "title": "Japan defence chief Koizumi in a tight spot over soldier’s alleged fatal assault",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/048916d7-762c-4358-954e-e43ee28002d9_25141e6d.jpg?itok=rAJjJCS8&v=1798345618",
+    "url": "https://www.scmp.com/news/asia/east-asia/article/3379435/japan-defence-chief-koizumi-tight-spot-over-soldiers-alleged-fatal-assault",
+    "published": "Sun, 27 Dec 2026 04:27:06 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627063"
+    "fetched_at": "2026-12-27T06:58:33.933755"
   },
   {
     "source": "rss",
     "category": "Chinese Media",
     "outlet": "News - South China Morning Post",
-    "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/a77606ae-aaae-4d56-8637-50622837a156_676792c5.jpg?itok=9sEXuTWs&v=1798290256",
-    "url": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
-    "published": "Sat, 26 Dec 2026 13:04:25 +0000",
+    "title": "Charity calls for better mental health support for ethnic minority Hongkongers",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/323e21bc-d1f4-4b3a-8fc8-9a3bed6d0022_7ddf427f.jpg?itok=NXYsZwfx&v=1798338751",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379428/charity-calls-better-mental-health-support-ethnic-minority-hongkongers",
+    "published": "Sun, 27 Dec 2026 04:00:11 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627104"
+    "fetched_at": "2026-12-27T06:58:33.933797"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Singapore in 2026: political shake-ups, a dialect debate and the worst haze in 11 years",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/25/ce313a3f-54c2-4ba4-bb58-af2a1fa5e5b2_4cc4013e.jpg?itok=X9wo4yfe&v=1798183862",
+    "url": "https://www.scmp.com/week-asia/politics/article/3379333/singapore-2026-political-shake-ups-dialect-debate-and-worst-haze-11-years",
+    "published": "Sun, 27 Dec 2026 03:00:10 +0000",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.933891"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "News - South China Morning Post",
+    "title": "Hong Kong records coldest morning of winter so far",
+    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/27/9bcecb4f-6e52-4036-a3ac-38069fef8f7e_6c6f2da0.jpg?itok=bQiq_KKj&v=1798338481",
+    "url": "https://www.scmp.com/news/hong-kong/society/article/3379427/hong-kong-records-coldest-morning-winter-so-far",
+    "published": "Sun, 27 Dec 2026 02:29:42 +0000",
+    "importance": 20,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:33.933909"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "Houthi attack on Riyadh leaves two killed, 24 others injured",
+    "title": "Brazil, Argentina to continue develop relations despite disagreements between leaders",
     "thumbnail": null,
-    "url": "https://tass.com/world/2241521",
-    "published": "Sat, 26 Dec 2026 19:02:06 +0300",
+    "url": "https://tass.com/economy/2241583",
+    "published": "Sun, 27 Dec 2026 05:43:01 +0300",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.305653"
+    "fetched_at": "2026-12-27T06:58:35.947954"
   },
   {
     "source": "rss",
@@ -1413,7 +1389,7 @@
     "published": "Fri, 25 Dec 2026 15:28:14 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442824"
+    "fetched_at": "2026-12-27T06:58:36.056714"
   },
   {
     "source": "rss",
@@ -1425,115 +1401,151 @@
     "published": "Thu, 24 Dec 2026 13:27:10 GMT",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.443023"
+    "fetched_at": "2026-12-27T06:58:36.056889"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "Houthis tighten grip on Yemen’s third-largest city (VIDEOS)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2ffcdd85f5401195272889.jpg",
-    "url": "https://rt-english.com/news/650605-houthis-tighten-grip-on-yemens/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 17:44:10 +0000",
+    "title": "Tehran celebrates Christmas despite war and economic hardship (VIDEO)",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e873885f5400bc40296e6.png",
+    "url": "https://rt-english.com/news/650581-tehran-celebrates-christmas-despite-war-economic-hardship/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 04:53:17 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.740868"
+    "fetched_at": "2026-12-27T06:58:39.378804"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "Israeli bombs fall near Gaza’s Christian sites on Christmas Eve (VIDEO)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e5abe2030277b7b3ecba5.png",
-    "url": "https://rt-english.com/news/650573-israeli-bombs-fall-near-gaza-christian-sites-christmas-eve/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 17:11:27 +0000",
+    "title": "Trump teases decision on Cuba operation in ‘next couple of weeks’",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e881e2030276a4d413e2e.jpg",
+    "url": "https://rt-english.com/news/650582-trump-teases-decision-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Fri, 25 Dec 2026 21:25:11 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741217"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "UK designates over 150 new ‘anti-drone sites’",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e982d85f5401195272848.jpg",
-    "url": "https://rt-english.com/news/650588-uk-anti-drone-sites/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 16:23:49 +0000",
-    "importance": 20,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741247"
+    "fetched_at": "2026-12-27T06:58:39.378883"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "Peruvians fight on Christmas Day to settle disputes",
+    "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 17:24:30 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 06:03:04 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918214"
+    "fetched_at": "2026-12-27T06:58:39.583237"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+    "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:43:43 +0000",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 05:06:12 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918370"
+    "fetched_at": "2026-12-27T06:58:39.583275"
   },
   {
     "source": "rss",
     "category": "Middle East",
     "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-    "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+    "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
     "thumbnail": null,
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-    "published": "Sat, 26 Dec 2026 15:04:20 +0000",
+    "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 03:55:34 +0000",
     "importance": 20,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.918507"
+    "fetched_at": "2026-12-27T06:58:39.583327"
   },
   {
     "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2025/06/thediplomat_2025-06-25-052333.jpg",
-    "url": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
-    "published": "Thu, 24 Dec 2026 15:16:00 +0900",
-    "importance": 20,
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+    "published": "Sat, 26 Dec 2026 23:56:56 GMT",
+    "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094185"
+    "fetched_at": "2026-12-27T06:58:30.663374"
   },
   {
     "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "China’s Marriage Markets Are Selling a Future Young People Don’t Want",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-23-033540.jpg",
-    "url": "https://thediplomat.com/2026/12/chinas-marriage-markets-are-selling-a-future-young-people-dont-want/",
-    "published": "Wed, 23 Dec 2026 03:35:00 +0900",
-    "importance": 18,
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "Christmas Saturday Special",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+    "published": "Sat, 26 Dec 2026 17:51:31 GMT",
+    "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094433"
+    "fetched_at": "2026-12-27T06:58:30.663395"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+    "published": "Sat, 26 Dec 2026 14:43:11 GMT",
+    "importance": 17,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:30.663438"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Bloomberg Markets",
+    "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+    "thumbnail": null,
+    "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+    "published": "Sat, 26 Dec 2026 12:50:24 GMT",
+    "importance": 17,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:30.663481"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "NYT > World News",
-    "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-    "published": "Sat, 26 Dec 2026 05:01:09 +0000",
+    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+    "published": "Sat, 26 Dec 2026 15:33:20 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924557"
+    "fetched_at": "2026-12-27T06:58:30.842228"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+    "published": "Sat, 26 Dec 2026 15:45:54 +0000",
+    "importance": 17,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:30.842290"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "NYT > World News",
+    "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+    "published": "Sat, 26 Dec 2026 20:45:09 +0000",
+    "importance": 17,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:30.842329"
   },
   {
     "source": "rss",
@@ -1545,115 +1557,55 @@
     "published": "Sat, 26 Dec 2026 11:11:41 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924832"
+    "fetched_at": "2026-12-27T06:58:30.842345"
   },
   {
     "source": "rss",
     "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Stop checking your phone and embrace Twixtmas",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F205d3f69-4ced-48b2-9b14-9b8276ab9d14.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-    "published": "Sat, 26 Dec 2026 05:00:20 GMT",
+    "outlet": "BBC News",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+    "published": "Sat, 26 Dec 2026 18:08:04 GMT",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945360"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c77b516-7133-4f13-a4fb-a82104f1b9f8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-    "importance": 17,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945383"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "International homepage",
-    "title": "Amazon falls further behind Starlink in satellite internet race",
-    "thumbnail": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f201f80-eb2f-41d8-a42a-338ca152fa6b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-    "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-    "published": "Sat, 26 Dec 2026 05:00:10 GMT",
-    "importance": 17,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.945452"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/0441edd7-5480-4c28-ae4f-ded8686a8a89_237238c5.jpg?itok=6C0q3xLd&v=1798282660",
-    "url": "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say",
-    "published": "Sat, 26 Dec 2026 10:57:46 +0000",
-    "importance": 17,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627180"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "News - South China Morning Post",
-    "title": "Hong Kong’s Muslims call for more mosques as small but significant population grows",
-    "thumbnail": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/20524ce4-379f-40c8-b88f-c24d4da4ceae_9f8e27c9.jpg?itok=bfpi92Iw&v=1798281437",
-    "url": "https://www.scmp.com/news/hong-kong/society/article/3379403/hong-kongs-muslims-call-more-mosques-small-significant-population-grows",
-    "published": "Sat, 26 Dec 2026 10:41:53 +0000",
-    "importance": 17,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.627234"
+    "fetched_at": "2026-12-27T06:58:31.429704"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "TASS",
-    "title": "At least 17 killed by landslides in Ecuador",
+    "title": "Switzerland confirms preliminary approval of OSCE presidencies by 2030",
     "thumbnail": null,
-    "url": "https://tass.com/emergencies/2241469",
-    "published": "Sat, 26 Dec 2026 09:00:28 +0300",
+    "url": "https://tass.com/world/2241563",
+    "published": "Sun, 27 Dec 2026 02:47:00 +0300",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.305966"
-  },
-  {
-    "source": "rss",
-    "category": "Russian Media",
-    "outlet": "TASS",
-    "title": "Peruvian mudslide death toll reaches 72",
-    "thumbnail": null,
-    "url": "https://tass.com/emergencies/2241461",
-    "published": "Sat, 26 Dec 2026 07:52:59 +0300",
-    "importance": 17,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.305992"
+    "fetched_at": "2026-12-27T06:58:35.948172"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "Pentagon commits more planes and troops to deportation efforts – AP",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f41db20302730572ce107.jpg",
-    "url": "https://rt-english.com/news/650592-pentagon-helps-demortation-drive/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Sat, 26 Dec 2026 04:37:30 +0000",
+    "title": "Houthis tighten grip on Yemen’s third-largest city (VIDEOS)",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2ffcdd85f5401195272889.jpg",
+    "url": "https://rt-english.com/news/650605-houthis-tighten-grip-on-yemens/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 17:44:10 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741038"
+    "fetched_at": "2026-12-27T06:58:39.378700"
   },
   {
     "source": "rss",
-    "category": "Russian Media",
-    "outlet": "RT World News",
-    "title": "Maldives orders crackdown on Christmas festivities",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2eccba2030271d0652f9b6.jpg",
-    "url": "https://rt-english.com/news/650589-maldives-christmas-celebrations-crackdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 20:08:14 +0000",
+    "category": "Middle East",
+    "outlet": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+    "title": "Arab bus driver attacked by group of yeshiva Jews",
+    "thumbnail": null,
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+    "published": "Sun, 27 Dec 2026 00:12:17 +0000",
     "importance": 17,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741150"
+    "fetched_at": "2026-12-27T06:58:39.583500"
   },
   {
     "source": "rss",
@@ -1665,7 +1617,7 @@
     "published": "Thu, 24 Dec 2026 16:40:54 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024430"
+    "fetched_at": "2026-12-27T06:58:31.429810"
   },
   {
     "source": "rss",
@@ -1677,7 +1629,67 @@
     "published": "Thu, 24 Dec 2026 13:34:28 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024545"
+    "fetched_at": "2026-12-27T06:58:31.429915"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Japan automakers double lineup of foreign-built cars sold at home",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+    "published": "",
+    "importance": 15,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074208"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown",
+    "published": "",
+    "importance": 15,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074236"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Japan must have immigration debate, not close its doors",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
+    "published": "",
+    "importance": 15,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074252"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Footloose in north Bali: Taking the less-traveled path",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path",
+    "published": "",
+    "importance": 15,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074285"
+  },
+  {
+    "source": "rss",
+    "category": "Chinese Media",
+    "outlet": "Nikkei Asia",
+    "title": "Foreign buyers snap up Japan companies at record pace in 2026",
+    "thumbnail": null,
+    "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
+    "published": "",
+    "importance": 15,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:34.074315"
   },
   {
     "source": "rss",
@@ -1689,7 +1701,7 @@
     "published": "",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758146"
+    "fetched_at": "2026-12-27T06:58:34.074348"
   },
   {
     "source": "rss",
@@ -1701,7 +1713,7 @@
     "published": "",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758167"
+    "fetched_at": "2026-12-27T06:58:34.074364"
   },
   {
     "source": "rss",
@@ -1713,31 +1725,7 @@
     "published": "",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758225"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters",
-    "published": "",
-    "importance": 15,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758280"
-  },
-  {
-    "source": "rss",
-    "category": "Chinese Media",
-    "outlet": "Nikkei Asia",
-    "title": "Japan greenlights draft budget with record spending hikes",
-    "thumbnail": null,
-    "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
-    "published": "",
-    "importance": 15,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:19.758297"
+    "fetched_at": "2026-12-27T06:58:34.074411"
   },
   {
     "source": "rss",
@@ -1749,7 +1737,7 @@
     "published": "Thu, 24 Dec 2026 15:02:57 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442976"
+    "fetched_at": "2026-12-27T06:58:36.056847"
   },
   {
     "source": "rss",
@@ -1761,31 +1749,7 @@
     "published": "Thu, 24 Dec 2026 11:05:00 GMT",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.443046"
-  },
-  {
-    "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/09/thediplomat_2026-09-21-184728.jpg",
-    "url": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias/",
-    "published": "Thu, 24 Dec 2026 14:32:00 +0900",
-    "importance": 15,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094072"
-  },
-  {
-    "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/10/thediplomat_2026-10-13-141907.jpeg",
-    "url": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/",
-    "published": "Thu, 24 Dec 2026 14:48:00 +0900",
-    "importance": 15,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094126"
+    "fetched_at": "2026-12-27T06:58:36.056908"
   },
   {
     "source": "rss",
@@ -1797,31 +1761,19 @@
     "published": "Thu, 24 Dec 2026 21:40:00 +0900",
     "importance": 15,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094154"
+    "fetched_at": "2026-12-27T06:58:39.717233"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "NYT > World News",
-    "title": "The Priest Who Became a D.J.",
-    "thumbnail": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
-    "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-    "published": "Fri, 25 Dec 2026 10:00:12 +0000",
+    "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+    "thumbnail": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-france-bars-dispatch-01-cvbl/26int-france-bars-dispatch-01-cvbl-mediumSquareAt3X.jpg",
+    "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+    "published": "Sat, 26 Dec 2026 05:01:09 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:15.924762"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Latest Market News Today on Fox Business",
-    "title": "Costco cutting prices on popular items after receiving tariff refunds",
-    "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/costco.jpg",
-    "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
-    "published": "Tue, 22 Dec 2026 15:59:54 -0500",
-    "importance": 14,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:16.645787"
+    "fetched_at": "2026-12-27T06:58:30.842181"
   },
   {
     "source": "rss",
@@ -1833,7 +1785,7 @@
     "published": "Fri, 25 Dec 2026 12:46:46 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442849"
+    "fetched_at": "2026-12-27T06:58:36.056734"
   },
   {
     "source": "rss",
@@ -1845,7 +1797,7 @@
     "published": "Fri, 25 Dec 2026 11:29:29 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442900"
+    "fetched_at": "2026-12-27T06:58:36.056778"
   },
   {
     "source": "rss",
@@ -1857,7 +1809,7 @@
     "published": "Fri, 25 Dec 2026 09:43:06 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.442923"
+    "fetched_at": "2026-12-27T06:58:36.056798"
   },
   {
     "source": "rss",
@@ -1869,31 +1821,31 @@
     "published": "Wed, 23 Dec 2026 16:17:57 GMT",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.443140"
+    "fetched_at": "2026-12-27T06:58:36.056975"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "Japan to pass biggest-ever defense budget",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e698520302779cb5a450d.jpg",
-    "url": "https://rt-english.com/news/650577-japan-record-military-budget/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 14:59:06 +0000",
+    "title": "Pentagon commits more planes and troops to deportation efforts – AP",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2f41db20302730572ce107.jpg",
+    "url": "https://rt-english.com/news/650592-pentagon-helps-demortation-drive/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Sat, 26 Dec 2026 04:37:30 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741274"
+    "fetched_at": "2026-12-27T06:58:39.378832"
   },
   {
     "source": "rss",
     "category": "Russian Media",
     "outlet": "RT World News",
-    "title": "Christmas spirit defies years of hardship in Bethlehem (VIDEO)",
-    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2e5f362030277d3d5951e8.png",
-    "url": "https://rt-english.com/news/650569-bethlehem-christmas-celebrations-holy-land/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-    "published": "Fri, 25 Dec 2026 13:27:56 +0000",
+    "title": "Maldives orders crackdown on Christmas festivities",
+    "thumbnail": "https://mf.b37mrtl.ru/files/2026.12/thumbnail/6b2eccba2030271d0652f9b6.jpg",
+    "url": "https://rt-english.com/news/650589-maldives-christmas-celebrations-crackdown/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
+    "published": "Fri, 25 Dec 2026 20:08:14 +0000",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:26.741335"
+    "fetched_at": "2026-12-27T06:58:39.378906"
   },
   {
     "source": "rss",
@@ -1905,7 +1857,19 @@
     "published": "Fri, 25 Dec 2026 22:04:00 +0900",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094037"
+    "fetched_at": "2026-12-27T06:58:39.717157"
+  },
+  {
+    "source": "rss",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2025/06/thediplomat_2025-06-25-052333.jpg",
+    "url": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
+    "published": "Thu, 24 Dec 2026 15:16:00 +0900",
+    "importance": 14,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.717268"
   },
   {
     "source": "rss",
@@ -1917,19 +1881,7 @@
     "published": "Thu, 24 Dec 2026 01:18:00 +0900",
     "importance": 14,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094241"
-  },
-  {
-    "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
-    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    "published": "Thu, 24 Dec 2026 03:20:17 GMT",
-    "importance": 11,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024477"
+    "fetched_at": "2026-12-27T06:58:39.717323"
   },
   {
     "source": "rss",
@@ -1941,7 +1893,7 @@
     "published": "Wed, 23 Dec 2026 09:57:01 GMT",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024590"
+    "fetched_at": "2026-12-27T06:58:31.429960"
   },
   {
     "source": "rss",
@@ -1953,31 +1905,31 @@
     "published": "Wed, 23 Dec 2026 12:36:17 GMT",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024613"
+    "fetched_at": "2026-12-27T06:58:31.429987"
   },
   {
     "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 03:03:02 GMT",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/09/thediplomat_2026-09-21-184728.jpg",
+    "url": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias/",
+    "published": "Thu, 24 Dec 2026 14:32:00 +0900",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024637"
+    "fetched_at": "2026-12-27T06:58:39.717185"
   },
   {
     "source": "rss",
-    "category": "European Media",
-    "outlet": "BBC News",
-    "title": "Why TV prices are beating inflation",
-    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    "published": "Wed, 23 Dec 2026 00:01:37 GMT",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/10/thediplomat_2026-10-13-141907.jpeg",
+    "url": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/",
+    "published": "Thu, 24 Dec 2026 14:48:00 +0900",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024658"
+    "fetched_at": "2026-12-27T06:58:39.717211"
   },
   {
     "source": "rss",
@@ -1989,19 +1941,7 @@
     "published": "Thu, 24 Dec 2026 21:22:00 +0900",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094212"
-  },
-  {
-    "source": "rss",
-    "category": "Alternative & Independent",
-    "outlet": "The Diplomat",
-    "title": "The Pacific Money Blog: 2026 Year in Review",
-    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2025/08/thediplomat_2025-08-28-150643.jpg",
-    "url": "https://thediplomat.com/2026/12/the-pacific-money-blog-2026-year-in-review/",
-    "published": "Thu, 24 Dec 2026 03:10:00 +0900",
-    "importance": 11,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094266"
+    "fetched_at": "2026-12-27T06:58:39.717297"
   },
   {
     "source": "rss",
@@ -2013,7 +1953,7 @@
     "published": "Thu, 24 Dec 2026 00:09:00 +0900",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094293"
+    "fetched_at": "2026-12-27T06:58:39.717365"
   },
   {
     "source": "rss",
@@ -2025,7 +1965,31 @@
     "published": "Wed, 23 Dec 2026 21:12:00 +0900",
     "importance": 11,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094322"
+    "fetched_at": "2026-12-27T06:58:39.717391"
+  },
+  {
+    "source": "rss",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "China’s Marriage Markets Are Selling a Future Young People Don’t Want",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2026/12/thediplomat_2026-12-23-033540.jpg",
+    "url": "https://thediplomat.com/2026/12/chinas-marriage-markets-are-selling-a-future-young-people-dont-want/",
+    "published": "Wed, 23 Dec 2026 03:35:00 +0900",
+    "importance": 11,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.717488"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Latest Market News Today on Fox Business",
+    "title": "Costco cutting prices on popular items after receiving tariff refunds",
+    "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2025/01/costco.jpg",
+    "url": "https://www.foxbusiness.com/markets/costco-cutting-prices-popular-items-after-receiving-tariff-refunds",
+    "published": "Tue, 22 Dec 2026 15:59:54 -0500",
+    "importance": 9,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.199816"
   },
   {
     "source": "rss",
@@ -2037,31 +2001,19 @@
     "published": "Wed, 23 Dec 2026 13:51:38 GMT",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:16.076609"
+    "fetched_at": "2026-12-27T06:58:30.928339"
   },
   {
     "source": "rss",
-    "category": "American Media",
-    "outlet": "Business News",
-    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-    "thumbnail": null,
-    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-    "published": "Tue, 22 Dec 2026 21:19:22 GMT",
+    "category": "European Media",
+    "outlet": "BBC News",
+    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "published": "Thu, 24 Dec 2026 03:20:17 GMT",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:16.076648"
-  },
-  {
-    "source": "rss",
-    "category": "American Media",
-    "outlet": "Latest Market News Today on Fox Business",
-    "title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
-    "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/jensen-huang-gtc-2026.jpg",
-    "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff",
-    "published": "Tue, 22 Dec 2026 14:51:02 -0500",
-    "importance": 8,
-    "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:16.645826"
+    "fetched_at": "2026-12-27T06:58:31.429851"
   },
   {
     "source": "rss",
@@ -2073,7 +2025,7 @@
     "published": "Wed, 23 Dec 2026 15:14:00 GMT",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024523"
+    "fetched_at": "2026-12-27T06:58:31.429893"
   },
   {
     "source": "rss",
@@ -2085,7 +2037,7 @@
     "published": "Wed, 23 Dec 2026 15:32:48 +0000",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:18.109170"
+    "fetched_at": "2026-12-27T06:58:32.114004"
   },
   {
     "source": "rss",
@@ -2097,7 +2049,19 @@
     "published": "Wed, 23 Dec 2026 16:43:04 GMT",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:21.443110"
+    "fetched_at": "2026-12-27T06:58:36.056949"
+  },
+  {
+    "source": "rss",
+    "category": "Alternative & Independent",
+    "outlet": "The Diplomat",
+    "title": "The Pacific Money Blog: 2026 Year in Review",
+    "thumbnail": "https://images.thediplomat.com/v1/td-list-l-2/2025/08/thediplomat_2025-08-28-150643.jpg",
+    "url": "https://thediplomat.com/2026/12/the-pacific-money-blog-2026-year-in-review/",
+    "published": "Thu, 24 Dec 2026 03:10:00 +0900",
+    "importance": 8,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:39.717342"
   },
   {
     "source": "rss",
@@ -2109,7 +2073,7 @@
     "published": "Wed, 23 Dec 2026 23:15:00 +0900",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094349"
+    "fetched_at": "2026-12-27T06:58:39.717415"
   },
   {
     "source": "rss",
@@ -2121,7 +2085,7 @@
     "published": "Wed, 23 Dec 2026 22:17:00 +0900",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094376"
+    "fetched_at": "2026-12-27T06:58:39.717438"
   },
   {
     "source": "rss",
@@ -2133,7 +2097,7 @@
     "published": "Wed, 23 Dec 2026 21:19:00 +0900",
     "importance": 8,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:27.094404"
+    "fetched_at": "2026-12-27T06:58:39.717463"
   },
   {
     "source": "rss",
@@ -2145,18 +2109,54 @@
     "published": "Tue, 22 Dec 2026 15:02:11 GMT",
     "importance": 7,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:17.024567"
+    "fetched_at": "2026-12-27T06:58:31.429933"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "BBC News",
+    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 03:03:02 GMT",
+    "importance": 7,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.430006"
+  },
+  {
+    "source": "rss",
+    "category": "European Media",
+    "outlet": "BBC News",
+    "title": "Why TV prices are beating inflation",
+    "thumbnail": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "published": "Wed, 23 Dec 2026 00:01:37 GMT",
+    "importance": 7,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.430024"
   },
   {
     "source": "rss",
     "category": "American Media",
     "outlet": "Business News",
-    "title": "Capital One to buy Cars.com for about $993 million",
+    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
     "thumbnail": null,
-    "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "published": "Mon, 21 Dec 2026 21:05:55 GMT",
+    "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+    "published": "Tue, 22 Dec 2026 21:19:22 GMT",
     "importance": 5,
     "importanceLabel": "Low",
-    "fetched_at": "2026-12-26T17:58:16.076676"
+    "fetched_at": "2026-12-27T06:58:30.928375"
+  },
+  {
+    "source": "rss",
+    "category": "American Media",
+    "outlet": "Latest Market News Today on Fox Business",
+    "title": "'I let you down': Inside Jensen Huang’s year-end message to Nvidia staff",
+    "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/jensen-huang-gtc-2026.jpg",
+    "url": "https://www.foxbusiness.com/markets/i-let-you-down-inside-jensen-huangs-year-end-message-nvidia-staff",
+    "published": "Tue, 22 Dec 2026 14:51:02 -0500",
+    "importance": 5,
+    "importanceLabel": "Low",
+    "fetched_at": "2026-12-27T06:58:31.199853"
   }
 ]
